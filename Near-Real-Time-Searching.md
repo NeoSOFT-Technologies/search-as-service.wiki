@@ -52,7 +52,7 @@ curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000'
   -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
 
 ```
-## Batching 
+### Batching 
 
 * Combine multiple requests in one HTTP call using JSON batching
 
