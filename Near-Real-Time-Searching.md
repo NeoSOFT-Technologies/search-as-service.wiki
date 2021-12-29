@@ -51,5 +51,67 @@ For example, if you started Solr using the bin/solr -e techproducts example comm
 curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000' \
   -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
 
+```
+### batching 
+
+* Combine multiple requests in one HTTP call using JSON batching
+
+* JSON batching allows you to optimize your application by combining multiple requests  into a single JSON object.
+
+First JSON batch request
+
+```
+
+{
+"batch":
+[
+  {
+        "books" :[
+  {
+    "id" : 1,
+    "color" : "The Lightning Thief",
+    "author" : "Rick Riordan",
+    "price" : 123
+  },
+  {
+    "id" : 2,
+    "color" : "The Lightning Thief",
+    "author" : "Rick Riordan",
+    "price" : 123
+  }
+],
+"movie" :[
+  {
+    "id" : 1,
+    "movie" : "The Lightning Thief",
+    "actor" : "Rick Riordan",
+    "price" : 123
+  },
+  {
+    "id" : 2,
+     "movie" : "The Thief",
+    "actor" : "Rick",
+    "price" : 623
+  }
+],
+"hero" :[
+  {
+    "id" : 1,
+    "movie" : "The Lightning Thief",
+    "actor" : "Rick Riordan",
+    "price" : 123
+  },
+  {
+    "id" : 2,
+     "movie" : "The Thief",
+    "actor" : "Rick",
+    "price" : 623
+  }
+]
+  }
+]
+}
+
+```
 
 
