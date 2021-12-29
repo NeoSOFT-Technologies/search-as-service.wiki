@@ -7,3 +7,17 @@
 However, pay special attention to cache and autowarm settings as they can have a significant impact on NRT performance.
 
 ### RealTime Get
+
+* For index updates to be visible (searchable), some kind of commit must reopen a searcher to a new point-in-time view of the index.
+
+* The realtime get feature allows retrieval (by unique-key) of the latest version of any documents without the associated cost of reopening a searcher. This is primarily useful when using Solr as a NoSQL data store and not just a search index.
+
+Real Time Get relies on the update log feature, which is enabled by default and can be configured in
+solrconfig.xml:
+
+```
+<updateLog>
+  <str name="dir">${solr.ulog.dir:}</str>
+</updateLog>
+
+```
