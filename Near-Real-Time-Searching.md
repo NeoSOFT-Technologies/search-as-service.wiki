@@ -22,17 +22,26 @@ solrconfig.xml:
 
 ```
 
-Real Time Get requests can be performed using the /get handler which exists implicitly in Solr - see Implicit RequestHandlers - it’s equivalent to the following configuration:
+Real Time Get requests can be performed using the /get handler which exists implicitly in Solr - see Implicit RequestHandlers - it’s equivalent to the following Service:
 
 ```
 
-<requestHandler name="/get" class="solr.RealTimeGetHandler">
-  <lst name="defaults">
-    <str name="omitHeader">true</str>
-    <str name="wt">json</str>
-    <str name="indent">true</str>
-  </lst>
-</requestHandler>
+public String parseSolrSchemaArray(String collectionName, String jsonString) {
+		SolrClient solrClient = new HttpSolrClient.Builder(baseSolrUrl + "/" + collectionName).build();
+
+		JSONObject jsonObject = new JSONObject(jsonString);
+		log.debug("json Object :-" + jsonObject);
+		JSONArray jArray = new JSONArray();
+
+		for (@SuppressWarnings("rawtypes")
+		Iterator iterator = jsonObject.keySet().iterator(); iterator.hasNext();) {
+			String key = (String) iterator.next();
+			jArray = (JSONArray) jsonObject.get(key);
+		}
+		log.debug("input array :-" + jArray.toString());
+
+		return jArray.toString();
+	}
 
 ```
 
