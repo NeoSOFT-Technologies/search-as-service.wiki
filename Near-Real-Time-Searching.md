@@ -52,13 +52,24 @@ curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000'
   -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
 
 ```
-### batching 
+## Batching 
 
 * Combine multiple requests in one HTTP call using JSON batching
 
 * JSON batching allows you to optimize your application by combining multiple requests  into a single JSON object.
 
-First JSON batch request
+### Request format
+
+
+A JSON batch request body consists of a single JSON object with one required property: requests. The requests property is an array of individual requests. For each individual request, the id, method, and url properties are required.
+
+The id property functions primarily as a correlation value to associate individual responses with requests. This allows the server to process requests in the batch in the most efficient order.
+
+The method and url properties are exactly what you would see at the start of any given HTTP request. The method is the HTTP method, and the URL is the resource URL the individual request would typically be sent to.
+
+Individual requests can optionally also contain a headers property and a body property. Both of these properties are typically JSON objects, as shown in the previous example. In some cases, the body might be a base64 URL-encoded value rather than a JSON object - for example, when the body is an image. When a body is included with the request, the headers object must contain a value for Content-Type.
+
+For Example:
 
 ```
 
@@ -72,13 +83,7 @@ First JSON batch request
     "color" : "The Lightning Thief",
     "author" : "Rick Riordan",
     "price" : 123
-  },
-  {
-    "id" : 2,
-    "color" : "The Lightning Thief",
-    "author" : "Rick Riordan",
-    "price" : 123
-  }
+  } 
 ],
 "movie" :[
   {
@@ -86,13 +91,7 @@ First JSON batch request
     "movie" : "The Lightning Thief",
     "actor" : "Rick Riordan",
     "price" : 123
-  },
-  {
-    "id" : 2,
-     "movie" : "The Thief",
-    "actor" : "Rick",
-    "price" : 623
-  }
+  }  
 ],
 "hero" :[
   {
