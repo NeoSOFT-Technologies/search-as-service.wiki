@@ -99,14 +99,8 @@ For Example:
     "movie" : "The Lightning Thief",
     "actor" : "Rick Riordan",
     "price" : 123
-  },
-  {
-    "id" : 2,
-     "movie" : "The Thief",
-    "actor" : "Rick",
-    "price" : 623
   }
-]
+  ]
   }
 ]
 }
