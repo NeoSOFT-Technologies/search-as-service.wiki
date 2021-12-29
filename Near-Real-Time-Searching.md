@@ -51,18 +51,5 @@ For example, if you started Solr using the bin/solr -e techproducts example comm
 curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000' \
   -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
 
-```
 
-
-Real Time Get requests can also be combined with filter queries, specified with an fq parameter, just like search requests:
-```
-{"response":
-  {"numFound":1,"start":0,"docs":
-    [ { "id":"mydoc",
-        "name":"realtime-get test!",
-        "_version_":1487137811571146752}
-    ]
- }
-}
-```
 
