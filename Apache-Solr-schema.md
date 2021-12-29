@@ -114,6 +114,7 @@ public SolrSchemaResponseDTO create(String tableName,String name,SolrSchemaDTO n
 
 ```
 ## 2) Updating Schema:
+* To add, remove or replace fields, dynamic field rules, copy field rules, or new field types, you can send a POST request to the /collection/schema/ endpoint with a sequence of commands to perform the requested actions
 
 ```
 public SolrSchemaResponseDTO update(String tableName, String name, SolrSchemaDTO newSolrSchemaDTO) {
