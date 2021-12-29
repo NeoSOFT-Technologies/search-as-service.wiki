@@ -1,0 +1,1 @@
+ ### * Near Real Time (NRT) search means that documents are available for search almost immediately after being indexed.
