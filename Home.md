@@ -10,8 +10,8 @@
 Unique keys assign a unique identity to each Solr document, similarly to the way primary keys work in databases. For example, the CategoryEntry index's schema.xml file defines catentry_id field as a unique key. Each of the default index types defines a single uniqueKey element in their corresponding schema.xml file.
 
 ## Field
-Every field must declare a unique name and associate it with one of the defined field types.
- For example:
-<field name="buyable" type="int" indexed="true" stored="true" multiValued="false"/>
+Every field must declare a unique name and associate it with one of the defined field types. For example:
+```<field name="buyable" type="int" indexed="true" stored="true" multiValued="false"/>
 <field name="mfName" type= "wc_text_${lang:en}" indexed="true" stored="true"  multiValued="false"/>
+```
 
