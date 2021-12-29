@@ -107,4 +107,18 @@ For Example:
 
 ```
 
+### Response format
+
+* The status code on a batch response is typically 200 or 400. If the batch request itself is malformed, the status code is 400. If the batch request is parseable, the status code is 200. A 200 status code on the batch response does not indicate that the individual requests inside the batch succeeded. This is why each individual response in the responses property has a status code.
+
+For Example:
+
+```
+
+[[{"color":"The Lightning Thief","author":"Rick Riordan","price":123,"id":1}],[{"actor":"Rick Riordan","movie":"The Lightning Thief","price":123,"id":1}],[{"actor":"Rick Riordan","movie":"The Lightning Thief","price":123,"id":1}]]
+
+```
+
+
+
 
