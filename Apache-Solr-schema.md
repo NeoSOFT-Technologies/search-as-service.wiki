@@ -19,7 +19,7 @@ Every field must declare a unique name and associate it with one of the defined 
 
 # Creating Schema And Updating Schema
 
-## 1) Creating Schema:
+## 1) **Creating Schema** :
 ```
 public SolrSchemaResponseDTO create(String tableName,String name,SolrSchemaDTO newSolrSchemaDTO) {
 		log.debug("Create Solr Schema: {}", name);
