@@ -21,3 +21,39 @@ solrconfig.xml:
 </updateLog>
 
 ```
+
+Real Time Get requests can be performed using the /get handler which exists implicitly in Solr - see Implicit RequestHandlers - it’s equivalent to the following configuration:
+
+```
+
+<requestHandler name="/get" class="solr.RealTimeGetHandler">
+  <lst name="defaults">
+    <str name="omitHeader">true</str>
+    <str name="wt">json</str>
+    <str name="indent">true</str>
+  </lst>
+</requestHandler>
+
+```
+
+For example, if you started Solr using the bin/solr -e techproducts example command, you could then index a new document (with out committing it) like so:
+
+```
+curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000' \
+  -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
+
+```
+
+
+Real Time Get requests can also be combined with filter queries, specified with an fq parameter, just like search requests:
+```
+{"response":
+  {"numFound":1,"start":0,"docs":
+    [ { "id":"mydoc",
+        "name":"realtime-get test!",
+        "_version_":1487137811571146752}
+    ]
+ }
+}
+```
+
