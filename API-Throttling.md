@@ -14,6 +14,14 @@ While there are various algorithms for API throttling, here are the basic steps 
 * If the request exceeds the limit, the API returns an error response to the user.
 * The user will have to wait for a pre-agreed time period, or pay to make any more API calls.
 
+## Rate Limits
+
+* A rate limit is the number of API calls an app or user can make within a given time period. If this limit is exceeded or if CPU or total time limits are exceeded, the app or user may be throttled. API requests made by a throttled user or app will fail.
+
+For Example :
+
+Max Request Size Limiter
+
 ```
 public ThrottlerMaxRequestSizeResponseDTO dataInjectionRequestSizeLimiter(String incomingData) {
 		/*
