@@ -13,3 +13,36 @@ While there are various algorithms for API throttling, here are the basic steps 
 * If the request is within limits, the API performs as usual and completes the user’s task.
 * If the request exceeds the limit, the API returns an error response to the user.
 * The user will have to wait for a pre-agreed time period, or pay to make any more API calls.
+
+```
+public ThrottlerMaxRequestSizeResponseDTO dataInjectionRequestSizeLimiter(String incomingData) {
+		/*
+		 * This method can apply Request Size Limiter Filter
+		 * accepting the raw incoming data in form of string as argument  
+		 */
+		logger.info("Max request size limiter is under process...");
+		
+    	double incomingRequestSizeInKBs = ThrottlerUtils.getSizeInkBs(incomingData);
+    	ThrottlerMaxRequestSizeResponseDTO throttlerMaxRequestSizeResponseDTO
+    		= new ThrottlerMaxRequestSizeResponseDTO();
+    	throttlerMaxRequestSizeResponseDTO.setIncomingRequestSize(incomingRequestSizeInKBs+"kB");
+    	
+    	// Max Request Size Limiter Logic
+		throttlerMaxRequestSizeResponseDTO.setMaxAllowedRequestSize(maxAllowedRequestSize);
+		if(isRequestSizeExceedingLimit(throttlerMaxRequestSizeResponseDTO)) {
+			throttlerMaxRequestSizeResponseDTO.setStatusCode(405);
+			throttlerMaxRequestSizeResponseDTO.setResponseMessage(
+					"Incoming request size exceeded the limit! "
+					+ "This request can't be processed");
+		} else {
+			throttlerMaxRequestSizeResponseDTO.setStatusCode(202);
+			throttlerMaxRequestSizeResponseDTO.setResponseMessage(
+					"Incoming request size is under the limit, can be processed");
+		}
+		logger.info("Max request size limiting has been applied");
+		return throttlerMaxRequestSizeResponseDTO;
+	}
+
+
+	
+```
