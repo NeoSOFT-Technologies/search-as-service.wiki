@@ -2,7 +2,7 @@
 
 * The Collections API is used to create, remove, or reload collections.
 
-In the context of SolrCloud you can use it to create collections with a specific number of shards and replicas, move replicas or shards, and create or delete collection aliases
+ * Collection is a logical index spread across multiple servers. Core is that part of server which runs one collection. In non-distributed search, Single server running the Solr can have multiple collections and each of those collection is also a core. So collection and core are same if search is not distributed
 
 
 ## CREATE: Create a Collection
