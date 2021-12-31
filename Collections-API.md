@@ -4,6 +4,7 @@
 
  * Collection is a logical index spread across multiple servers. Core is that part of server which runs one collection. In non-distributed search, Single server running the Solr can have multiple collections and each of those collection is also a core. So collection and core are same if search is not distributed
 
+* The response will include the status of the request and the new core names. If the status is anything other than "success", an error message will explain why the request failed.
 
 ## CREATE: Create a Collection
  For Example:
