@@ -20,6 +20,8 @@ Every field must declare a unique name and associate it with one of the defined 
 # Creating Schema And Updating Schema
 
 ## 1) **Creating Schema** :
+
+ * For Example:
 ```
 public SolrSchemaResponseDTO create(String tableName,String name,SolrSchemaDTO newSolrSchemaDTO) {
 		log.debug("Create Solr Schema: {}", name);
@@ -114,6 +116,7 @@ public SolrSchemaResponseDTO create(String tableName,String name,SolrSchemaDTO n
 
 ```
 ## 2) Updating Schema:
+ * For Example:
 * To add, remove or replace fields, dynamic field rules, copy field rules, or new field types, you can send a POST request to the /collection/schema/ endpoint with a sequence of commands to perform the requested actions
 
 ```
