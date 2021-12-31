@@ -55,6 +55,7 @@
 ## Rename: Rename a Collection
  For Example:
 
+ In The below Example we are Rename a Collection by passing old collectionName and collectionNewName
 ```
 
  public SolrResponseDTO rename(String collectionName, String collectionNewName) {
