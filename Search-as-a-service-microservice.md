@@ -10,29 +10,34 @@
 
 * Response
 
-* In the response body it will return statuscode, tablename and message. which can return Successfully created Solr Collection.
+  * In the response body it will return statuscode, tablename and message. which can return Successfully created Solr Collection.
 
 
 ![Screenshot (111)](https://user-images.githubusercontent.com/87525355/150326555-c3f36d67-8371-4c44-bcf0-7a010452e45a.png)
 
 ### Api for get all tables
 
+* In below get api we are getting all the tables.
+
 ![Screenshot (92)](https://user-images.githubusercontent.com/87525355/150307741-969c5925-c8be-4fdd-aed7-f7da2db8d13b.png)
 
 * Response
+  * In the response body it will return statuscode, message. and all the table names which is present in solr.
 
 ![Screenshot (93)](https://user-images.githubusercontent.com/87525355/150308225-9aa0e23d-619a-46ea-9b45-3108e86117bb.png)
 
 ### Api for table is exists 
 
+* In below get api we are checking table is exists or not  exists by passing table name.
+
 ![Screenshot (96)](https://user-images.githubusercontent.com/87525355/150310206-6c424c40-360c-4c0a-8a5b-d9c4ec55cfff.png)
 
-* Response
-
+* Response for table is exists.
+  * In the response body it will return statuscode and message contain a boolean value true  and table name if its exists.
 ![Screenshot (98)](https://user-images.githubusercontent.com/87525355/150310709-fc02f656-1c4f-42d6-842b-ed4cae30071e.png)
 
-* Response
-* passing wrong table name
+* Response for table is not exists.
+  * In the response body it will return statuscode and message contain a boolean value false and table name.
 ![Screenshot (100)](https://user-images.githubusercontent.com/87525355/150311029-292c8694-01ec-46c6-8f65-d6281cbc6be5.png)
 
 ### Api for capacity plans
