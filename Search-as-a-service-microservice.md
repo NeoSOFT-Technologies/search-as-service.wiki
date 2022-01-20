@@ -38,3 +38,11 @@
 * Response
 
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
+
+### Delete Tables
+
+![Screenshot (107)](https://user-images.githubusercontent.com/87525355/150317886-4f4ad1dc-07d7-40d2-b2c9-046222b7b0bf.png)
+
+* Response
+
+![Screenshot (109)](https://user-images.githubusercontent.com/87525355/150318199-77287262-2396-46e8-b033-5427ebb1e322.png)
