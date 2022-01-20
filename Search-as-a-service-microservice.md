@@ -2,7 +2,7 @@
 # Tables :-
 
 
-### Api for create table
+### Api for create tables
 
 
 ![Screenshot (83)](https://user-images.githubusercontent.com/87525355/150306084-10cae81d-1c0b-4570-9aca-f337bf9c13c4.png)
@@ -11,7 +11,7 @@
 
 ![Screenshot (88)](https://user-images.githubusercontent.com/87525355/150306959-5d6f4923-fded-4136-8747-3f379d946b0f.png)
 
-### Api for get all table
+### Api for get all tables
 
 ![Screenshot (92)](https://user-images.githubusercontent.com/87525355/150307741-969c5925-c8be-4fdd-aed7-f7da2db8d13b.png)
 
