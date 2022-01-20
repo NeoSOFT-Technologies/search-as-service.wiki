@@ -37,21 +37,24 @@
 ![Screenshot (98)](https://user-images.githubusercontent.com/87525355/150310709-fc02f656-1c4f-42d6-842b-ed4cae30071e.png)
 
 * Response for table is not exists.
-  * In the response body it will return statuscode and message contain a boolean value false and table name.
+  * In the response body it will return statuscode and message contain a boolean value false and the passing table name.
 ![Screenshot (100)](https://user-images.githubusercontent.com/87525355/150311029-292c8694-01ec-46c6-8f65-d6281cbc6be5.png)
 
 ### Api for capacity plans
 
+* In below get api we are getting all the capacity plans by executing query.
+
 ![Screenshot (103)](https://user-images.githubusercontent.com/87525355/150317273-473021b4-0fdf-4e6e-82ad-c055c731e41a.png)
 
 * Response
-
+  * In the response body it will return statuscode, message. and all the capacity plans which is present in solr.
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
 ### Api for delete tables
+* In below delete api we are deleteing the table by passing table name.
 
 ![Screenshot (107)](https://user-images.githubusercontent.com/87525355/150317886-4f4ad1dc-07d7-40d2-b2c9-046222b7b0bf.png)
 
 * Response
-
+  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
 ![Screenshot (109)](https://user-images.githubusercontent.com/87525355/150318199-77287262-2396-46e8-b033-5427ebb1e322.png)
