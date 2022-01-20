@@ -2,7 +2,7 @@
 # Tables :-
 
 
-### Create  Table
+### Api for create table
 
 
 ![Screenshot (83)](https://user-images.githubusercontent.com/87525355/150306084-10cae81d-1c0b-4570-9aca-f337bf9c13c4.png)
@@ -11,7 +11,7 @@
 
 ![Screenshot (88)](https://user-images.githubusercontent.com/87525355/150306959-5d6f4923-fded-4136-8747-3f379d946b0f.png)
 
-### Get All Table
+### Api for get all table
 
 ![Screenshot (92)](https://user-images.githubusercontent.com/87525355/150307741-969c5925-c8be-4fdd-aed7-f7da2db8d13b.png)
 
@@ -19,7 +19,7 @@
 
 ![Screenshot (93)](https://user-images.githubusercontent.com/87525355/150308225-9aa0e23d-619a-46ea-9b45-3108e86117bb.png)
 
-### Table is
+### Api for table is exists 
 
 ![Screenshot (96)](https://user-images.githubusercontent.com/87525355/150310206-6c424c40-360c-4c0a-8a5b-d9c4ec55cfff.png)
 
@@ -31,7 +31,7 @@
 * passing wrong table name
 ![Screenshot (100)](https://user-images.githubusercontent.com/87525355/150311029-292c8694-01ec-46c6-8f65-d6281cbc6be5.png)
 
-### Capacity plans
+### Api for capacity plans
 
 ![Screenshot (103)](https://user-images.githubusercontent.com/87525355/150317273-473021b4-0fdf-4e6e-82ad-c055c731e41a.png)
 
@@ -39,7 +39,7 @@
 
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
-### Delete Tables
+### Api for delete tables
 
 ![Screenshot (107)](https://user-images.githubusercontent.com/87525355/150317886-4f4ad1dc-07d7-40d2-b2c9-046222b7b0bf.png)
 
