@@ -4,13 +4,16 @@
 
 ### Api for create tables
 
-* For creating tables we are using verb layer. In the verb layer there is create method which is taking collection Name and capacity planning(sku)return solrCollectionServicePort.
+* In below post api we are creating table. In that we are passing collection Name and capacity planning(sku).
 
 ![Screenshot (83)](https://user-images.githubusercontent.com/87525355/150306084-10cae81d-1c0b-4570-9aca-f337bf9c13c4.png)
 
 * Response
 
-![Screenshot (88)](https://user-images.githubusercontent.com/87525355/150306959-5d6f4923-fded-4136-8747-3f379d946b0f.png)
+* In the response body it will return statuscode, tablename and message. which can return Successfully created Solr Collection.
+
+
+![Screenshot (111)](https://user-images.githubusercontent.com/87525355/150326555-c3f36d67-8371-4c44-bcf0-7a010452e45a.png)
 
 ### Api for get all tables
 
