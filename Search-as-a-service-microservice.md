@@ -18,3 +18,15 @@
 * Response
 
 ![Screenshot (93)](https://user-images.githubusercontent.com/87525355/150308225-9aa0e23d-619a-46ea-9b45-3108e86117bb.png)
+
+### Table is
+
+![Screenshot (96)](https://user-images.githubusercontent.com/87525355/150310206-6c424c40-360c-4c0a-8a5b-d9c4ec55cfff.png)
+
+* Response
+
+![Screenshot (98)](https://user-images.githubusercontent.com/87525355/150310709-fc02f656-1c4f-42d6-842b-ed4cae30071e.png)
+
+* Response
+* passing wrong table name
+![Screenshot (100)](https://user-images.githubusercontent.com/87525355/150311029-292c8694-01ec-46c6-8f65-d6281cbc6be5.png)
