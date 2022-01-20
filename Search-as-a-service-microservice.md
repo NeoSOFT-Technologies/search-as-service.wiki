@@ -30,3 +30,11 @@
 * Response
 * passing wrong table name
 ![Screenshot (100)](https://user-images.githubusercontent.com/87525355/150311029-292c8694-01ec-46c6-8f65-d6281cbc6be5.png)
+
+### Capacity plans
+
+![Screenshot (103)](https://user-images.githubusercontent.com/87525355/150317273-473021b4-0fdf-4e6e-82ad-c055c731e41a.png)
+
+* Response
+
+![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
