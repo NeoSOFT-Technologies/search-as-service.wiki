@@ -65,6 +65,16 @@
 
 ### Api for create Schema 
 
+
+![Screenshot (119)](https://user-images.githubusercontent.com/87525355/150480888-eee2de8b-6a7f-4b0b-b074-eb89e8409575.png)
+
+* Response
+  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+
+![Screenshot (121)](https://user-images.githubusercontent.com/87525355/150481061-2fe2f38b-5748-45c9-b528-95230e546c5e.png)
+
+### Api for Get All Schema 
+
 ![Screenshot (113)](https://user-images.githubusercontent.com/87525355/150471918-abfb9883-4df6-4bf2-8609-9ecc5962b115.png)
 
 * Response
