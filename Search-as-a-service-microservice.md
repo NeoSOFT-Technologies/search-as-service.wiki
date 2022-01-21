@@ -84,3 +84,24 @@
 
 
 ![Screenshot (117)](https://user-images.githubusercontent.com/87525355/150480490-621ef9fa-5e1f-4ae2-8989-4b3eda086dc0.png)
+
+### Api for Delete Schema 
+
+![Screenshot (123)](https://user-images.githubusercontent.com/87525355/150481367-1efecda6-dea9-41b8-80bf-063688e81c18.png)
+
+
+* Response
+  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+
+![Screenshot (125)](https://user-images.githubusercontent.com/87525355/150481539-0b906542-d7df-4c71-8672-ca0cf9d25f01.png)
+
+### Api for Rename Schema 
+
+![Screenshot (127)](https://user-images.githubusercontent.com/87525355/150481720-86c6984e-3f44-46d8-8194-5a4ed6aa24fd.png)
+
+
+* Response
+  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+
+
+![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
