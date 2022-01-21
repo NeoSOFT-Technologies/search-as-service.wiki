@@ -74,35 +74,43 @@
 
 ![Screenshot (121)](https://user-images.githubusercontent.com/87525355/150481061-2fe2f38b-5748-45c9-b528-95230e546c5e.png)
 
-### Api for Get All Schema 
+### Api for Get Schema 
+
+* In below get Api we are getting Schema. In that we are passing TableName.
 
 ![Screenshot (113)](https://user-images.githubusercontent.com/87525355/150471918-abfb9883-4df6-4bf2-8609-9ecc5962b115.png)
 
 * Response
-  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+  * In the response body it will return statuscode, tablename and Attributes. 
 
 ![Screenshot (115)](https://user-images.githubusercontent.com/87525355/150480147-cb2c069f-89bf-4603-8e67-edd68eeadd64.png)
 
+* Response
+  * When passing invalid table name it will response statuscode is 400, tablename is null and Attributes is null.
 
 ![Screenshot (117)](https://user-images.githubusercontent.com/87525355/150480490-621ef9fa-5e1f-4ae2-8989-4b3eda086dc0.png)
 
 ### Api for Delete Schema 
 
+* In below delete Api we are Deleting Schema. In that we are passing TableName for  delete Schema. 
+
 ![Screenshot (123)](https://user-images.githubusercontent.com/87525355/150481367-1efecda6-dea9-41b8-80bf-063688e81c18.png)
 
 
 * Response
-  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+  * In the response body it will return statuscode, tablename and Attributes.
 
 ![Screenshot (125)](https://user-images.githubusercontent.com/87525355/150481539-0b906542-d7df-4c71-8672-ca0cf9d25f01.png)
 
 ### Api for Rename Schema 
 
+* In below put Api we are Rename Schema. In that we are passing TableName for  Rename Schema. 
+
 ![Screenshot (127)](https://user-images.githubusercontent.com/87525355/150481720-86c6984e-3f44-46d8-8194-5a4ed6aa24fd.png)
 
 
 * Response
-  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+  * In the response body it will return statuscode, tablename and Attributes.
 
 
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
