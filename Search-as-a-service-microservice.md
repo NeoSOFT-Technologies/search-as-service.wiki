@@ -65,11 +65,12 @@
 
 ### Api for create Schema 
 
+* In below post api we are creating Schema. In that we are passing TableName, Name and Attributes.
 
 ![Screenshot (119)](https://user-images.githubusercontent.com/87525355/150480888-eee2de8b-6a7f-4b0b-b074-eb89e8409575.png)
 
 * Response
-  * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
+  * In the response body it will return statuscode, tablename and Attributes. 
 
 ![Screenshot (121)](https://user-images.githubusercontent.com/87525355/150481061-2fe2f38b-5748-45c9-b528-95230e546c5e.png)
 
