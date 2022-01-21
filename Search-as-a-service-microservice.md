@@ -104,13 +104,11 @@
 
 ### Api for Rename Schema 
 
-* In below put Api we are Rename Schema. In that we are passing TableName for  Rename Schema. 
+* In below put Api we are rename schema. In that we are passing TableName for  Rename Schema. 
 
 ![Screenshot (127)](https://user-images.githubusercontent.com/87525355/150481720-86c6984e-3f44-46d8-8194-5a4ed6aa24fd.png)
 
 
 * Response
   * In the response body it will return statuscode, tablename and Attributes.
-
-
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
