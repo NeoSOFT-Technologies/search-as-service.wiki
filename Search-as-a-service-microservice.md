@@ -59,3 +59,8 @@
   * In the response body it will return statuscode, tablename and message. which can return Successfully delete Solr Collection.
 
 ![Screenshot (109)](https://user-images.githubusercontent.com/87525355/150318199-77287262-2396-46e8-b033-5427ebb1e322.png)
+
+
+# Schema
+
+![Screenshot (113)](https://user-images.githubusercontent.com/87525355/150471918-abfb9883-4df6-4bf2-8609-9ecc5962b115.png)
