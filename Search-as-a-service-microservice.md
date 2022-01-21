@@ -110,5 +110,5 @@
 
 
 * Response
-  * In the response body it will return statuscode, tablename and Attributes.
+  * In the response body it will return statuscode, tablename and Attribute.
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
