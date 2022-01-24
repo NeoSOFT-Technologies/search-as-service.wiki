@@ -113,6 +113,22 @@
   * In the response body it will return statuscode, tablename and Attribute.
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
 
+
+# File Upload
+
+![Screenshot (139)](https://user-images.githubusercontent.com/87525355/150732662-c75e65c3-c6d6-42ca-9780-d1016a55e6cf.png)
+
+
+
+
+* Response
+  * In the response body it will return message.
+
+
+![Screenshot (140)](https://user-images.githubusercontent.com/87525355/150732785-418d6471-c9f3-4e42-9fc8-233d5c66021f.png)
+
+
+
 # RabbitMQ
 
 ### Api for Rabbit_MQ 
