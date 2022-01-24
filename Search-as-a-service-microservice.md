@@ -146,3 +146,7 @@
   * In the response body it will return message.
 
 ![Screenshot (136)](https://user-images.githubusercontent.com/87525355/150726918-7be9b7a0-ee19-4d6d-ba1a-ccc25872262c.png)
+
+# Input Documents
+
+
