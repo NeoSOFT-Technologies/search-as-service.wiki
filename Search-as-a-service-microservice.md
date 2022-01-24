@@ -154,7 +154,7 @@
 * commit= true
   * this is ensure that as soon as index is updated, it is written to disk.
 * Softcommit= true 
-  * solr make changes to Lucene quickly, but dose not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish
+  * solr make changes to Lucene quickly, but dose not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
 * In below post api for input documents. In that we are passing table name and near real time (NRT).
 
   
