@@ -112,3 +112,11 @@
 * Response
   * In the response body it will return statuscode, tablename and Attribute.
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
+
+# RabbitMQ
+
+
+![Screenshot (134)](https://user-images.githubusercontent.com/87525355/150726565-78124b78-0b5a-4458-9b84-463317e0b93c.png)
+
+
+
