@@ -149,4 +149,15 @@
 
 # Input Documents
 
+### Api for Input Documents
 
+* In below post api for input documents. In that we are passing tablename and near real time (NRT).
+
+
+![Screenshot (144)](https://user-images.githubusercontent.com/87525355/150738622-49be6f5f-ed27-4670-bbc3-3b56c75509cf.png)
+
+
+* Response
+  * In the response body it will return statusCode, name, message.
+
+![Screenshot (146)](https://user-images.githubusercontent.com/87525355/150739289-7f930c0e-2c07-4785-bee3-910cb1a89ea0.png)
