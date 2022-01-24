@@ -116,6 +116,8 @@
 
 # File Upload
 
+* In below post api we are uploading a file. In that we have to choose file from drive.
+
 ![Screenshot (139)](https://user-images.githubusercontent.com/87525355/150732662-c75e65c3-c6d6-42ca-9780-d1016a55e6cf.png)
 
 
