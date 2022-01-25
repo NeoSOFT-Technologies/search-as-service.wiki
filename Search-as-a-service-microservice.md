@@ -207,5 +207,14 @@
 
 ### Api for throttler MRS
 
-![Uploading Screenshot (160).png…]()
+* In below get api we are  Applying rate limiter on sample web app.
+
+![Screenshot (160)](https://user-images.githubusercontent.com/87525355/150918360-2666025f-370f-4d5e-a308-e36f44a42cb0.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (161)](https://user-images.githubusercontent.com/87525355/150918516-15ff0393-eabd-446b-9847-7d5c3e69bc18.png)
+
+
 
