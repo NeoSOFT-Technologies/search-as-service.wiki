@@ -114,38 +114,7 @@
 ![Screenshot (129)](https://user-images.githubusercontent.com/87525355/150481867-1e1f2314-52f7-48ad-be82-05ef80cf998d.png)
 
 
-# FileUpload
 
-### Api for FileUpload
-
-* In below post api we are uploading a file. In that we have to choose file from drive.
-
-![Screenshot (139)](https://user-images.githubusercontent.com/87525355/150732662-c75e65c3-c6d6-42ca-9780-d1016a55e6cf.png)
-
-
-
-
-* Response
-  * In the response body it will return message.
-
-
-![Screenshot (140)](https://user-images.githubusercontent.com/87525355/150732785-418d6471-c9f3-4e42-9fc8-233d5c66021f.png)
-
-
-
-# RabbitMQ
-
-### Api for Rabbit_MQ 
-
-* In below post api we are creating message queue. In that we are passing message which can store in queue
-
-![Screenshot (134)](https://user-images.githubusercontent.com/87525355/150726565-78124b78-0b5a-4458-9b84-463317e0b93c.png)
-
-
-* Response
-  * In the response body it will return message.
-
-![Screenshot (136)](https://user-images.githubusercontent.com/87525355/150726918-7be9b7a0-ee19-4d6d-ba1a-ccc25872262c.png)
 
 # Input Documents
 
