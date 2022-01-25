@@ -246,7 +246,7 @@
 
  ### Api for Get cacheschema 
 
-In below get Api we are getting cacheschema. In that we are passing tableName and name.
+* In below get Api we are getting cacheschema. In that we are passing tableName and name.
 
 
 ![Screenshot (172)](https://user-images.githubusercontent.com/87525355/150935138-12572c40-5e5c-4e31-a812-4c11edd4bf56.png)
