@@ -184,7 +184,7 @@
 
 ### Api for throttler MRS
 
-* In below get api we are  Applying rate limiter on sample web app.
+* In below get api we are  Applying maximum request size throttling on data injection  .
 
 ![Screenshot (153)](https://user-images.githubusercontent.com/87525355/150917190-f128908b-e931-48f0-b8b1-5fcc072981e6.png)
 
@@ -194,22 +194,25 @@
 ![Screenshot (154)](https://user-images.githubusercontent.com/87525355/150917296-7868e5c7-a863-4f54-943f-bb6b49525cfa.png)
 
 
-### Api for throttler MRS
+### Api for throttler health
 
-* In below get api we are  Applying rate limiter on sample web app.
+* In below get api for health limiter.
 
 ![Screenshot (157)](https://user-images.githubusercontent.com/87525355/150917748-8743cf1d-fad3-4053-8b6b-a8e129c87a3b.png)
 
 * Response
   * In the response body it will return message.
 
+
 ![Screenshot (158)](https://user-images.githubusercontent.com/87525355/150917922-17a1a7a2-86e7-4fbd-88ff-3e7b63566881.png)
 
-### Api for throttler MRS
 
-* In below get api we are  Applying rate limiter on sample web app.
+### Api for throttler Tables
+
+* In below get api we are  Applying rate limiter on table.
 
 ![Screenshot (160)](https://user-images.githubusercontent.com/87525355/150918360-2666025f-370f-4d5e-a308-e36f44a42cb0.png)
+
 
 * Response
   * In the response body it will return message.
