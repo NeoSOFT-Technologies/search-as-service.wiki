@@ -243,3 +243,26 @@
   * In the response body it will return message.
 
 ![Screenshot (169)](https://user-images.githubusercontent.com/87525355/150934604-c47b0e1c-e5f2-4888-9199-34c9de4ebcbc.png)
+
+ ### Api for Get cacheschema 
+
+* In below get api we are  Applying rate limiter on table.
+
+
+![Screenshot (172)](https://user-images.githubusercontent.com/87525355/150935138-12572c40-5e5c-4e31-a812-4c11edd4bf56.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (173)](https://user-images.githubusercontent.com/87525355/150935367-4f987962-fb70-482d-8098-0971bf8d28e3.png)
+
+ ### Api for delete cacheschema 
+
+* In below get api we are  Applying rate limiter on table.
+
+![Screenshot (176)](https://user-images.githubusercontent.com/87525355/150935685-cfc89ec5-01bc-4a39-98bc-511a8f009069.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (177)](https://user-images.githubusercontent.com/87525355/150935817-8bdce208-ef2e-4461-8caa-8e9f06036d54.png)
