@@ -220,49 +220,50 @@
 ![Screenshot (161)](https://user-images.githubusercontent.com/87525355/150918516-15ff0393-eabd-446b-9847-7d5c3e69bc18.png)
 
 
-# Solr in memeory cache
+# Solr Inmemeory cache
 
  ### Api for create cacheschema 
 
-* In below get api we are  Applying rate limiter on table.
+* In below post api we are creating cacheschema . In that we are passing TableName, Name and Attributes.
 
 ![Screenshot (164)](https://user-images.githubusercontent.com/87525355/150933471-9d10dcc5-6784-4613-b4a3-c2fc9365cccf.png)
 
 * Response
-  * In the response body it will return message.
+  * In the response body it will return tableName, name, statuscode and attributes.
 
 ![Screenshot (165)](https://user-images.githubusercontent.com/87525355/150933691-494bb425-fc4d-4c10-8974-4e3e1bf297bd.png)
 
  ### Api for update cacheschema 
 
-* In below get api we are  Applying rate limiter on table.
+* In below put api  we are passing TableName and Name for update cacheschema.
 
 ![Screenshot (168)](https://user-images.githubusercontent.com/87525355/150934334-aa2462ae-9844-42b3-a82b-59e385a1a06d.png)
 
 * Response
-  * In the response body it will return message.
+  * In the response body it will return tableName, name, statuscode and attributes.
 
 ![Screenshot (169)](https://user-images.githubusercontent.com/87525355/150934604-c47b0e1c-e5f2-4888-9199-34c9de4ebcbc.png)
 
  ### Api for Get cacheschema 
 
-* In below get api we are  Applying rate limiter on table.
+In below get Api we are getting cacheschema. In that we are passing tableName and name.
 
 
 ![Screenshot (172)](https://user-images.githubusercontent.com/87525355/150935138-12572c40-5e5c-4e31-a812-4c11edd4bf56.png)
 
+
 * Response
-  * In the response body it will return message.
+  * In the response body it will return tableName, name, statuscode and attributes.
 
 ![Screenshot (173)](https://user-images.githubusercontent.com/87525355/150935367-4f987962-fb70-482d-8098-0971bf8d28e3.png)
 
  ### Api for delete cacheschema 
 
-* In below get api we are  Applying rate limiter on table.
+* In below delete Api we are Deleting cacheschema . In that we are passing TableName and name for delete cacheschema.
 
 ![Screenshot (176)](https://user-images.githubusercontent.com/87525355/150935685-cfc89ec5-01bc-4a39-98bc-511a8f009069.png)
 
 * Response
-  * In the response body it will return message.
+  * In the response body it will return tableName, name, statuscode and attributes.
 
 ![Screenshot (177)](https://user-images.githubusercontent.com/87525355/150935817-8bdce208-ef2e-4461-8caa-8e9f06036d54.png)
