@@ -168,7 +168,7 @@
 ![Screenshot (146)](https://user-images.githubusercontent.com/87525355/150739289-7f930c0e-2c07-4785-bee3-910cb1a89ea0.png)
 
 
-# throttler
+# Throttler
 
 ### Api for throttler test
 
@@ -220,4 +220,13 @@
 ![Screenshot (161)](https://user-images.githubusercontent.com/87525355/150918516-15ff0393-eabd-446b-9847-7d5c3e69bc18.png)
 
 
+# Solr in memeory cache
 
+* In below get api we are  Applying rate limiter on table.
+
+![Screenshot (164)](https://user-images.githubusercontent.com/87525355/150933471-9d10dcc5-6784-4613-b4a3-c2fc9365cccf.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (165)](https://user-images.githubusercontent.com/87525355/150933691-494bb425-fc4d-4c10-8974-4e3e1bf297bd.png)
