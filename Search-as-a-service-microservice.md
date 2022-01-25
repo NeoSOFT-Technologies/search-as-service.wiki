@@ -222,6 +222,8 @@
 
 # Solr in memeory cache
 
+ ### Api for create cacheschema 
+
 * In below get api we are  Applying rate limiter on table.
 
 ![Screenshot (164)](https://user-images.githubusercontent.com/87525355/150933471-9d10dcc5-6784-4613-b4a3-c2fc9365cccf.png)
@@ -230,3 +232,14 @@
   * In the response body it will return message.
 
 ![Screenshot (165)](https://user-images.githubusercontent.com/87525355/150933691-494bb425-fc4d-4c10-8974-4e3e1bf297bd.png)
+
+ ### Api for update cacheschema 
+
+* In below get api we are  Applying rate limiter on table.
+
+![Screenshot (168)](https://user-images.githubusercontent.com/87525355/150934334-aa2462ae-9844-42b3-a82b-59e385a1a06d.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (169)](https://user-images.githubusercontent.com/87525355/150934604-c47b0e1c-e5f2-4888-9199-34c9de4ebcbc.png)
