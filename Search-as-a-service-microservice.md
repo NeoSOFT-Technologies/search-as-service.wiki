@@ -176,3 +176,36 @@
 
 ![Screenshot (149)](https://user-images.githubusercontent.com/87525355/150916467-b6992a95-7ebb-4196-afbe-0bf7c5074dbd.png)
 
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (150)](https://user-images.githubusercontent.com/87525355/150916927-7deac5b3-3ad7-487d-9a45-90aa00b7ceba.png)
+
+### Api for throttler MRS
+
+* In below get api we are  Applying rate limiter on sample web app.
+
+![Screenshot (153)](https://user-images.githubusercontent.com/87525355/150917190-f128908b-e931-48f0-b8b1-5fcc072981e6.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (154)](https://user-images.githubusercontent.com/87525355/150917296-7868e5c7-a863-4f54-943f-bb6b49525cfa.png)
+
+
+### Api for throttler MRS
+
+* In below get api we are  Applying rate limiter on sample web app.
+
+![Screenshot (157)](https://user-images.githubusercontent.com/87525355/150917748-8743cf1d-fad3-4053-8b6b-a8e129c87a3b.png)
+
+* Response
+  * In the response body it will return message.
+
+![Screenshot (158)](https://user-images.githubusercontent.com/87525355/150917922-17a1a7a2-86e7-4fbd-88ff-3e7b63566881.png)
+
+### Api for throttler MRS
+
+![Uploading Screenshot (160).png…]()
+
