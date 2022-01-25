@@ -166,3 +166,13 @@
   * In the response body it will return statusCode, name, message.
 
 ![Screenshot (146)](https://user-images.githubusercontent.com/87525355/150739289-7f930c0e-2c07-4785-bee3-910cb1a89ea0.png)
+
+
+# throttler
+
+### Api for throttler test
+
+* In below get api we are  Applying rate limiter on sample web app.
+
+![Screenshot (149)](https://user-images.githubusercontent.com/87525355/150916467-b6992a95-7ebb-4196-afbe-0bf7c5074dbd.png)
+
