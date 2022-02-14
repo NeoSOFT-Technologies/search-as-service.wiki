@@ -2,31 +2,30 @@
 
 ### Api for create ManageTable
 
-* In below post api we are creating ManageTable. In that we are passing clientId  and In the Request body passing tableName, schemaName, capacity planning(sku) and attributes.
+* In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
 
 ![Screenshot (189)](https://user-images.githubusercontent.com/87525355/153824724-a26192ec-55b9-42df-8942-67fdce90ec78.png)
 
 * Response
-  * In the response body it will return responseStatusCode 200 and responseMessage is table Demo1, is created successfully
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo_1 is created. "1" in the table name is the clientID of the user.
 
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
+### API for Update ManageTable
 
-### Api for Update ManageTable
-
-* In below put api we are Update the table by passing tableName and clientid.
+* In the below PUT API, it is used to update the schema of the table by passing tableName and the clientID.
 
 ![Screenshot (215)](https://user-images.githubusercontent.com/87525355/153836502-6b8c8db3-4a09-4bd0-bdff-c3adae99497b.png)
 
 * Response
-  * In the response body it will return responseStatusCode, responseMessage which can return Schema is updated successfully.
+   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is updated.
 
 ![Screenshot (216)](https://user-images.githubusercontent.com/87525355/153836773-4dc4444c-e671-4016-91de-faf4f3387716.png)
 
 
 ### Api for delete ManageTable
 
-* In below delete api we are deleteing the table by passing tableName and clientid.
+* In the below delete API we are deleting the table by passing tableName and clientID.
 
 ![Screenshot (207)](https://user-images.githubusercontent.com/87525355/153833726-6bf2771b-06fe-480d-997d-ffd81edb926e.png)
 
