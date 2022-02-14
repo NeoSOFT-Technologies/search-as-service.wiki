@@ -1,5 +1,15 @@
 # ManageTables 
 
+### Api for create ManageTable
+
+![Screenshot (189)](https://user-images.githubusercontent.com/87525355/153824724-a26192ec-55b9-42df-8942-67fdce90ec78.png)
+
+* Response
+  * In the response body it will return responseStatusCode 200 and responseMessage is table Demo1, is created successfully
+
+![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
+
+
 ### Api for capacity plans
 
 * In below get api we are getting all the capacity plans by executing query.
