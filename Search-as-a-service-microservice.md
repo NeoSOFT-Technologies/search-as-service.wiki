@@ -78,7 +78,7 @@
 
 ![Screenshot (204)](https://user-images.githubusercontent.com/87525355/153832256-4804fc28-65b9-45eb-bb61-f74603fc4ac4.png)
 
-### API for capacity plans
+### API for GET capacity plans
 
 * In the below GET API we are getting all the capacity plans by executing a query.
 
