@@ -11,6 +11,19 @@
 
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
+
+### Api for delete ManageTable
+
+* In below delete api we are deleteing the table by passing tableName and clientid.
+
+![Screenshot (207)](https://user-images.githubusercontent.com/87525355/153833726-6bf2771b-06fe-480d-997d-ffd81edb926e.png)
+
+* Response
+  * In the response body it will return responseStatusCode, responseMessage. which can return Successfully deleted.
+
+![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
+
+
 ### Api for get all ManageTable
 
 * In below get api we are getting all the ManageTable.
