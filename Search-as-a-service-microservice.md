@@ -12,6 +12,18 @@
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
 
+### Api for Update ManageTable
+
+* In below put api we are Update the table by passing tableName and clientid.
+
+![Screenshot (215)](https://user-images.githubusercontent.com/87525355/153836502-6b8c8db3-4a09-4bd0-bdff-c3adae99497b.png)
+
+* Response
+  * In the response body it will return responseStatusCode, responseMessage which can return Schema is updated successfully.
+
+![Screenshot (216)](https://user-images.githubusercontent.com/87525355/153836773-4dc4444c-e671-4016-91de-faf4f3387716.png)
+
+
 ### Api for delete ManageTable
 
 * In below delete api we are deleteing the table by passing tableName and clientid.
