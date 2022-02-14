@@ -23,6 +23,16 @@
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
+### Api for Undo delete ManageTable
+
+* In below put api we are deleteing the table by passing tableName and clientid.
+
+![Screenshot (211)](https://user-images.githubusercontent.com/87525355/153835100-20ea0a28-6c16-4484-9120-ae3cf1c31129.png)
+
+* Response
+  * In the response body it will return responseStatusCode, responseMessage which is return Undo Deleteion of Table Performed Successfully for Client id.
+
+![Screenshot (212)](https://user-images.githubusercontent.com/87525355/153835337-8c1b9cee-9202-4c64-9054-6b23ba9d8e6a.png)
 
 ### Api for get all ManageTable
 
