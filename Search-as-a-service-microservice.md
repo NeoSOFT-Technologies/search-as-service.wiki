@@ -11,6 +11,17 @@
 
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
+### Api for get all ManageTable
+
+* In below get api we are getting all the ManageTable.
+
+![Screenshot (194)](https://user-images.githubusercontent.com/87525355/153826825-9e6f2a04-c4e8-4f14-8ec3-80c3600307bf.png)
+
+* Response
+  * In the response body it will return responseStatusCode, responseMessage. and all the items names which is present in solr.
+
+![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
+
 
 ### Api for capacity plans
 
