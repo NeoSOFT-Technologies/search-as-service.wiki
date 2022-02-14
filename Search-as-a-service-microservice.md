@@ -33,6 +33,12 @@
 
 ![Screenshot (199)](https://user-images.githubusercontent.com/87525355/153828228-5ae09d30-7874-4dfc-b825-0364aafa58da.png)
 
+### Api for get all ManageTable Details.
+
+* In below get Api we are getting Details. In that we are passing TableName.
+
+![Screenshot (201)](https://user-images.githubusercontent.com/87525355/153828996-36488117-eea9-497e-a030-f51226cac464.png)
+
 ### Api for capacity plans
 
 * In below get api we are getting all the capacity plans by executing query.
