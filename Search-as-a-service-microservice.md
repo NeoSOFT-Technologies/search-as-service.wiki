@@ -1,6 +1,6 @@
 # ManageTables 
 
-### Api for create ManageTable
+### API for CREATE ManageTable
 
 * In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
 
@@ -11,7 +11,7 @@
 
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
-### API for Update ManageTable
+### API for UPDATE ManageTable
 
 * In the below PUT API, it is used to update the schema of the table by passing tableName and the clientID.
 
@@ -23,31 +23,31 @@
 ![Screenshot (216)](https://user-images.githubusercontent.com/87525355/153836773-4dc4444c-e671-4016-91de-faf4f3387716.png)
 
 
-### Api for delete ManageTable
+### API for DELETE ManageTable
 
-* In the below delete API we are deleting the table by passing tableName and clientID.
+* In the below DELETE API we are deleting the table by passing tableName and clientID.
 
 ![Screenshot (207)](https://user-images.githubusercontent.com/87525355/153833726-6bf2771b-06fe-480d-997d-ffd81edb926e.png)
 
 * Response
-  * In the response body it will return responseStatusCode, responseMessage. which can return Successfully deleted.
+  * In the response body, it will return responseStatusCode, responseMessage. which can return Successfully deleted.
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
-### Api for Undo  ManageTable
+### API for undo  ManageTable
 
-* In below put api we are deleteing the table by passing tableName and clientid.
+* In the below PUT API we are deleting the table by passing tableName and clientID.
 
 ![Screenshot (211)](https://user-images.githubusercontent.com/87525355/153835100-20ea0a28-6c16-4484-9120-ae3cf1c31129.png)
 
 * Response
-  * In the response body it will return responseStatusCode is 200, responseMessage which is return Undo Deleteion of Table Performed Successfully for Client id.
+  * In the response body, it will return responseStatusCode, responseMessage which is return Undo Deletion of Table Performed Successfully for Client id.
 
 ![Screenshot (212)](https://user-images.githubusercontent.com/87525355/153835337-8c1b9cee-9202-4c64-9054-6b23ba9d8e6a.png)
 
-### Api for get all ManageTable
+### API for GET all ManageTable
 
-* In below get api we are getting all the ManageTable.
+* In the below GET API we are getting all the ManageTable.
 
 ![Screenshot (194)](https://user-images.githubusercontent.com/87525355/153826825-9e6f2a04-c4e8-4f14-8ec3-80c3600307bf.png)
 
@@ -56,38 +56,38 @@
 
 ![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
 
-### Api for Get ManageTable Schema 
+### API for GET ManageTable Schema 
 
-* In below get Api we are getting Schema. In that we are passing TableName and clientid.
+* In below GET Api we are getting Schema. In that, we are passing TableName and clientID.
 
 ![Screenshot (198)](https://user-images.githubusercontent.com/87525355/153827695-0d564591-706e-48a7-8ff3-8d8b2c12868d.png)
 
 * Response
-  * In the response body it will return statusCode, tablename, message and Attributes. 
+  * In the response body, it will return statusCode, tablename, message, and Attributes. 
 
 ![Screenshot (199)](https://user-images.githubusercontent.com/87525355/153828228-5ae09d30-7874-4dfc-b825-0364aafa58da.png)
 
-### Api for get all ManageTable Details.
+### API for GET all ManageTable Details.
 
-* In below get Api we are getting Details. In that we are passing TableName.
+* In the below GET API we are getting Details. In that, we are passing TableName.
 
 ![Screenshot (201)](https://user-images.githubusercontent.com/87525355/153828996-36488117-eea9-497e-a030-f51226cac464.png)
 
 * Response
-  * In the response body it will return all the Details.
+  * In the response body, it will return all the Details.
 
 ![Screenshot (204)](https://user-images.githubusercontent.com/87525355/153832256-4804fc28-65b9-45eb-bb61-f74603fc4ac4.png)
 
-### Api for capacity plans
+### API for capacity plans
 
-* In below get api we are getting all the capacity plans by executing query.
+* In the below GET API we are getting all the capacity plans by executing a query.
 
 
 ![Screenshot (187)](https://user-images.githubusercontent.com/87525355/153822926-5bd0f199-3233-43db-8f2a-008d1dde4716.png)
 
 
 * Response
-  * In the response body it will return statuscode, message. and all the capacity plans which is present in solr.
+  * In the response body, it will return statuscode, message. and all the capacity plans which are present in solr.
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
 # Tables 
@@ -95,7 +95,7 @@
 
 ### Api for create tables
 
-* In below post api we are creating table. In that we are passing collection Name and capacity planning(sku).
+* In the below post api we are creating table. In that we are passing collection Name and capacity planning(sku).
 
 ![Screenshot (83)](https://user-images.githubusercontent.com/87525355/150306084-10cae81d-1c0b-4570-9aca-f337bf9c13c4.png)
 
