@@ -39,6 +39,11 @@
 
 ![Screenshot (201)](https://user-images.githubusercontent.com/87525355/153828996-36488117-eea9-497e-a030-f51226cac464.png)
 
+* Response
+  * In the response body it will return all the Details.
+
+![Screenshot (204)](https://user-images.githubusercontent.com/87525355/153832256-4804fc28-65b9-45eb-bb61-f74603fc4ac4.png)
+
 ### Api for capacity plans
 
 * In below get api we are getting all the capacity plans by executing query.
