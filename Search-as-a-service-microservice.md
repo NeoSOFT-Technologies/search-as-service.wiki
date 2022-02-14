@@ -22,6 +22,16 @@
 
 ![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
 
+### Api for Get ManageTable Schema 
+
+* In below get Api we are getting Schema. In that we are passing TableName and clientid.
+
+![Screenshot (198)](https://user-images.githubusercontent.com/87525355/153827695-0d564591-706e-48a7-8ff3-8d8b2c12868d.png)
+
+* Response
+  * In the response body it will return statusCode, tablename, message and Attributes. 
+
+![Screenshot (199)](https://user-images.githubusercontent.com/87525355/153828228-5ae09d30-7874-4dfc-b825-0364aafa58da.png)
 
 ### Api for capacity plans
 
