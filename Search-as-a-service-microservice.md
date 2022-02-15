@@ -229,16 +229,16 @@
 
 ![Screenshot (221)](https://user-images.githubusercontent.com/87525355/154004477-858f584f-631c-45b3-8873-ed1f7342b56b.png)
 
-### API for Input Documents
+### API for NRT Input Documents
 
 
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
 
   
 
-![Screenshot (220)](https://user-images.githubusercontent.com/87525355/154004246-be6c8086-b2eb-4f01-a596-964c8f9ada28.png
+![Screenshot (228)](https://user-images.githubusercontent.com/87525355/154012193-f5b993b2-2b1e-41eb-b525-ea001a5e0879.png)
 
 * Response
   * In the response body, it will return the status code, name, message.
 
-![Screenshot (221)](https://user-images.githubusercontent.com/87525355/154004477-858f584f-631c-45b3-8873-ed1f7342b56b.png)
+![Screenshot (229)](https://user-images.githubusercontent.com/87525355/154012338-de74f44a-47a8-41c4-b6c0-2c5a7074b521.png)
