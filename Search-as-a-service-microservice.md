@@ -30,7 +30,8 @@
 ![Screenshot (207)](https://user-images.githubusercontent.com/87525355/153833726-6bf2771b-06fe-480d-997d-ffd81edb926e.png)
 
 * Response
-  * In the response body, it will return responseStatusCode, responseMessage. which can return Successfully deleted.
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is 
+   deleted Successfully.
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
