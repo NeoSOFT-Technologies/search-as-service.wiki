@@ -72,12 +72,12 @@
 
 * In the below GET API we are getting Details. In that, we are passing TableName.
 
-![Screenshot (201)](https://user-images.githubusercontent.com/87525355/153828996-36488117-eea9-497e-a030-f51226cac464.png)
+![Screenshot (233)](https://user-images.githubusercontent.com/87525355/154016750-e7c83524-8175-4fe9-a482-0e4ef5531c80.png)
 
 * Response
   * For the successful response, the response body will return all the Details.
 
-![Screenshot (204)](https://user-images.githubusercontent.com/87525355/153832256-4804fc28-65b9-45eb-bb61-f74603fc4ac4.png)
+![Screenshot (234)](https://user-images.githubusercontent.com/87525355/154016996-f976515a-6c5e-473e-a2b5-834447433248.png)
 
 ### API for GET capacity plans
 
