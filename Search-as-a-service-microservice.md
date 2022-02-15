@@ -39,7 +39,7 @@
 
 * In the below PUT API we are undoing the deleted table by passing tableName and clientID.
 
-![Screenshot (211)](https://user-images.githubusercontent.com/87525355/153835100-20ea0a28-6c16-4484-9120-ae3cf1c31129.png)
+![image_2022_02_15T07_15_17_220Z](https://user-images.githubusercontent.com/87525355/154012760-656426a5-11b8-42c1-9fe6-e522511946dc.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo_1 Undo Deletion Successfully.  
