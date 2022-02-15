@@ -42,8 +42,7 @@
 ![Screenshot (211)](https://user-images.githubusercontent.com/87525355/153835100-20ea0a28-6c16-4484-9120-ae3cf1c31129.png)
 
 * Response
-  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo_1  
-      Undo Deletion Successfully.  
+  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo_1 Undo Deletion Successfully.  
 
 ![Screenshot (212)](https://user-images.githubusercontent.com/87525355/153835337-8c1b9cee-9202-4c64-9054-6b23ba9d8e6a.png)
 
@@ -60,12 +59,12 @@
 
 ### API for GET ManageTable Schema 
 
-* In below GET Api we are getting Schema. In that, we are passing TableName and clientID.
+* In the below GET API we are getting Schema. In that, we are passing TableName and clientID.
 
 ![Screenshot (198)](https://user-images.githubusercontent.com/87525355/153827695-0d564591-706e-48a7-8ff3-8d8b2c12868d.png)
 
 * Response
-  * In the response body, it will return statusCode, tablename, message, and Attributes. 
+  * For the successful response, the response body will return the status code, tablename, message, and Attributes. 
 
 ![Screenshot (199)](https://user-images.githubusercontent.com/87525355/153828228-5ae09d30-7874-4dfc-b825-0364aafa58da.png)
 
@@ -76,7 +75,7 @@
 ![Screenshot (201)](https://user-images.githubusercontent.com/87525355/153828996-36488117-eea9-497e-a030-f51226cac464.png)
 
 * Response
-  * In the response body, it will return all the Details.
+  * For the successful response, the response body will return all the Details.
 
 ![Screenshot (204)](https://user-images.githubusercontent.com/87525355/153832256-4804fc28-65b9-45eb-bb61-f74603fc4ac4.png)
 
@@ -89,7 +88,8 @@
 
 
 * Response
-  * In the response body, it will return statuscode, message. and all the capacity plans which are present in solr.
+  *For the successful response, it will return statuscode, message. and all the capacity plans which are present in solr.
+
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
 # Tables 
