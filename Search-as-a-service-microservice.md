@@ -195,7 +195,7 @@
 
 ![Screenshot (125)](https://user-images.githubusercontent.com/87525355/150481539-0b906542-d7df-4c71-8672-ca0cf9d25f01.png)
 
-### Api for Rename Schema 
+### API for Rename Schema 
 
 * In below put Api we are rename schema. In that we are passing TableName for  Rename Schema. 
 
