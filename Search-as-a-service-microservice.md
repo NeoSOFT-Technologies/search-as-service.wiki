@@ -37,12 +37,13 @@
 
 ### API for undo  ManageTable
 
-* In the below PUT API we are deleting the table by passing tableName and clientID.
+* In the below PUT API we are undoing the deleted table by passing tableName and clientID.
 
 ![Screenshot (211)](https://user-images.githubusercontent.com/87525355/153835100-20ea0a28-6c16-4484-9120-ae3cf1c31129.png)
 
 * Response
-  * In the response body, it will return responseStatusCode, responseMessage which is return Undo Deletion of Table Performed Successfully for Client id.
+  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo_1  
+      Undo Deletion Successfully.  
 
 ![Screenshot (212)](https://user-images.githubusercontent.com/87525355/153835337-8c1b9cee-9202-4c64-9054-6b23ba9d8e6a.png)
 
@@ -53,7 +54,7 @@
 ![Screenshot (194)](https://user-images.githubusercontent.com/87525355/153826825-9e6f2a04-c4e8-4f14-8ec3-80c3600307bf.png)
 
 * Response
-  * In the response body it will return responseStatusCode, responseMessage. and all the items names which is present in solr.
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
 
 ![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
 
