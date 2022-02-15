@@ -214,19 +214,19 @@
 ### Api for Input Documents
 
 * commit= true
-  * this is ensure that as soon as index is updated, it is written to disk.
+  * This ensures that as soon as the index is updated, it is written to disk.
 * Softcommit= true 
-  * solr make changes to Lucene quickly, but dose not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
+  * Solr make changes to Lucene quickly, but does not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
 * In below post api for input documents. In that we are passing table name and near real time (NRT).
 
   
 
-![Screenshot (144)](https://user-images.githubusercontent.com/87525355/150738622-49be6f5f-ed27-4670-bbc3-3b56c75509cf.png)
+![Screenshot (220)](https://user-images.githubusercontent.com/87525355/154004246-be6c8086-b2eb-4f01-a596-964c8f9ada28.png)
 
 
 * Response
-  * In the response body it will return statusCode, name, message.
+  * In the response body, it will return status code, name, message.
 
-![Screenshot (146)](https://user-images.githubusercontent.com/87525355/150739289-7f930c0e-2c07-4785-bee3-910cb1a89ea0.png)
+![Screenshot (221)](https://user-images.githubusercontent.com/87525355/154004477-858f584f-631c-45b3-8873-ed1f7342b56b.png)
 
 
