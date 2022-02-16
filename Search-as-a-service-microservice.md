@@ -1,6 +1,6 @@
 # ManageTables 
 
-### API for CREATE ManageTable
+### API for CREATE ManageTable 
 
 * In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
 
