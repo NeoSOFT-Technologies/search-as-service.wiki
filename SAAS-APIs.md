@@ -35,7 +35,7 @@
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
-### restore Table
+### Restore Table
 
 * In the below PUT API we are undoing the deleted table by passing tableName and clientID.
 
