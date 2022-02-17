@@ -1,6 +1,6 @@
 # Description
 
-In Search as a Service product we got some positive responses like 200 for successful and something like we got some negative responses like 400 for BAD REQUEST.
+In Search as a Service product we got some positive response like 200 for successful and as well as we got some negative response like 400 for BAD REQUEST.
 
 # ManageTables APIs
 ### CREATE Table 
