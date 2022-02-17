@@ -42,7 +42,7 @@
 ![Screenshot (238)](https://user-images.githubusercontent.com/87525355/154414409-12d7a054-e83d-42de-b8f1-b62c35f134bb.png)
 
 * Response
-  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo Deletion Successfully.  
+  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo restore Successfully.  
 
 ![Screenshot (239)](https://user-images.githubusercontent.com/87525355/154414538-de920189-59ae-4e52-adfa-62e6d11fb950.png))
 
