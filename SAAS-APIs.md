@@ -4,12 +4,12 @@
 
 * In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
 
-![Screenshot (189)](https://user-images.githubusercontent.com/87525355/153824724-a26192ec-55b9-42df-8942-67fdce90ec78.png)
+![Screenshot (244)](https://user-images.githubusercontent.com/87525355/154415127-dd168497-cd06-4438-9c69-83dd53e4d7db.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo_1 is created. "1" in the table name is the clientID of the user.
 
-![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
+![Screenshot (245)](https://user-images.githubusercontent.com/87525355/154415263-48934c3d-8dda-4b50-8a1a-8077c7f8fb6b.png)
 
 ###  UPDATE Table
 
