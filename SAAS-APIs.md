@@ -80,7 +80,7 @@
 
 * Response
 
-   *For the successful response, it will return statuscode, message. and all the capacity plans which are present in solr.
+   * For the successful response, it will return statuscode, message. and all the capacity plans which are present in solr.
 
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
