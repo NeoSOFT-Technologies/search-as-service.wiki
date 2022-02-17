@@ -13,12 +13,12 @@
 
 ###  UPDATE Table
 
-* In the below PUT API, it is used to update the schema of the table by passing tableName and the clientID.
+* In the below PUT API, it is used to update the column of the table by passing tableName and the clientID.
 
 ![Screenshot (248)](https://user-images.githubusercontent.com/87525355/154415558-aa030e42-c429-4d40-9103-0eb25c685653.png)
 
 * Response
-   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is updated.
+   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo is updated successfully.
 
 ![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
 
@@ -37,7 +37,7 @@
 
 ### Restore Table
 
-* In the below PUT API we are undoing the deleted table by passing tableName and clientID.
+* In the below PUT API we are restoring the deleted table by passing tableName and clientID.
 
 ![Screenshot (238)](https://user-images.githubusercontent.com/87525355/154414409-12d7a054-e83d-42de-b8f1-b62c35f134bb.png)
 
@@ -48,7 +48,7 @@
 
 ### GET Tables
 
-* In the below GET API we are getting all the ManageTable.
+* In the below GET API we are getting the Table.
 
 ![Screenshot (241)](https://user-images.githubusercontent.com/87525355/154414773-e6439361-7e13-4395-a587-02cd70c9ab60.png)
 
