@@ -11,7 +11,7 @@ Alternatively we can have Multiple @Controller class throwing the same kind of e
 ### Advantage
 The advantage of global exception handling is all the code necessary for handling any kind of error in the whole of our application can be separated and modularized.
 
-# ManageTables APIs
+# ManageTables APIs Exception Handling
 ### CREATE Table 
 
 In **Create table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" in response
@@ -59,7 +59,7 @@ In **Get table Info** request, if we pass wrong input then we got error and that
 * Request
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
 
-# Input Documents
+# Input Documents Exception Handling
 ### Input Documents
 
 ### NRT Input Documents
