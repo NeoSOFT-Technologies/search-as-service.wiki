@@ -48,7 +48,7 @@
 
 ### GET Tables
 
-* In the below GET API we are getting the Table.
+* In the below GET API we are getting the Table bypassing the clientId.
 
 ![Screenshot (241)](https://user-images.githubusercontent.com/87525355/154414773-e6439361-7e13-4395-a587-02cd70c9ab60.png)
 
