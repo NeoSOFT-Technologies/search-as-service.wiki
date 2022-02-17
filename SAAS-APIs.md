@@ -15,12 +15,12 @@
 
 * In the below PUT API, it is used to update the schema of the table by passing tableName and the clientID.
 
-![Screenshot (215)](https://user-images.githubusercontent.com/87525355/153836502-6b8c8db3-4a09-4bd0-bdff-c3adae99497b.png)
+![Screenshot (248)](https://user-images.githubusercontent.com/87525355/154415558-aa030e42-c429-4d40-9103-0eb25c685653.png)
 
 * Response
    * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is updated.
 
-![Screenshot (216)](https://user-images.githubusercontent.com/87525355/153836773-4dc4444c-e671-4016-91de-faf4f3387716.png)
+![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
 
 
 ### DELETE Table
