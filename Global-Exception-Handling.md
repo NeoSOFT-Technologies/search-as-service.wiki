@@ -45,32 +45,16 @@ In **Delete table** request, if we try to delete already deleted table then we g
 
 ### API for undo  ManageTable
 
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
+In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Exception Occured While Performing Restore Delete For Table in response
 
 
-* Request
-* Response
-
-### API for GET all ManageTable
-
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
+* Request and Response
+![Undo table](https://user-images.githubusercontent.com/65208936/154411960-32b27b4e-5733-4f1f-8f24-df66cbb706ad.png)
 
 
-* Request
-* Response
+### API for GET ManageTable Info
 
-### API for GET ManageTable Schema
-
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
-
+In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Table does not exist in response
 
 * Request
-* Response
-
-### API for GET all ManageTable Details
-
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
-
-
-* Request
-* Response
+![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
