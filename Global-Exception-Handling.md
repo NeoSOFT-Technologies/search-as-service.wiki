@@ -11,8 +11,8 @@ Alternatively we can have Multiple @Controller class throwing the same kind of e
 ### Advantage
 The advantage of global exception handling is all the code necessary for handling any kind of error in the whole of our application can be separated and modularized.
 
-# Manage Tables Resource
-### API for CREATE ManageTable 
+# ManageTables APIs
+### CREATE Table 
 
 In **Create table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" in response
 
@@ -24,7 +24,7 @@ In **Create table** request, if we pass wrong input then we got error and that e
 
 ![Create table)](https://user-images.githubusercontent.com/65208936/154265539-f9ca379c-b837-461b-bc3f-9a8620fd193a.png)
 
-### API for UPDATE ManageTable
+### UPDATE Table
 
 In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong name then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
 
@@ -34,7 +34,7 @@ In **Update table** request, if we pass wrong input then we got error and that e
 * Response
 ![Update table](https://user-images.githubusercontent.com/65208936/154289068-e6a37553-0bf1-4194-a450-e7309bf783fb.png)
 
-### API for DELETE ManageTable
+### DELETE Table
 
 In **Delete table** request, if we try to delete already deleted table then we got error and that error we handle this using the exception. In below images we are passing wrong table name then got exception as "BAD_REQUEST" i.e Table name For Client ID is Already Under Deletion in response
 
@@ -43,7 +43,7 @@ In **Delete table** request, if we try to delete already deleted table then we g
 
 * Response
 
-### API for undo  ManageTable
+### Restore Table
 
 In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Exception Occured While Performing Restore Delete For Table in response
 
@@ -52,7 +52,7 @@ In **Update table** request, if we pass wrong input then we got error and that e
 ![Undo table](https://user-images.githubusercontent.com/65208936/154411960-32b27b4e-5733-4f1f-8f24-df66cbb706ad.png)
 
 
-### API for GET ManageTable Info
+### GET Table Info
 
 In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Table does not exist in response
 
@@ -60,5 +60,6 @@ In **Get table Info** request, if we pass wrong input then we got error and that
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
 
 # Input Document Resource
-### API for ingest Input Document Table Info
+### Input Documents
 
+### NRT Input Documents
