@@ -1,6 +1,6 @@
-# ManageTables 
+# ManageTables APIs
 
-### API for CREATE ManageTable 
+### CREATE Table 
 
 * In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
 
@@ -11,7 +11,7 @@
 
 ![Screenshot (191)](https://user-images.githubusercontent.com/87525355/153825154-ca16b973-d00a-40ba-b610-034199af6acc.png)
 
-### API for UPDATE ManageTable
+###  UPDATE Table
 
 * In the below PUT API, it is used to update the schema of the table by passing tableName and the clientID.
 
@@ -23,7 +23,7 @@
 ![Screenshot (216)](https://user-images.githubusercontent.com/87525355/153836773-4dc4444c-e671-4016-91de-faf4f3387716.png)
 
 
-### API for DELETE ManageTable
+### DELETE Table
 
 * In the below DELETE API we are deleting the table by passing tableName and clientID.
 
@@ -35,7 +35,7 @@
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
-### API for undo  ManageTable
+### restore Table
 
 * In the below PUT API we are undoing the deleted table by passing tableName and clientID.
 
@@ -46,7 +46,7 @@
 
 ![Screenshot (212)](https://user-images.githubusercontent.com/87525355/153835337-8c1b9cee-9202-4c64-9054-6b23ba9d8e6a.png)
 
-### API for GET all ManageTable
+### GET all Table
 
 * In the below GET API we are getting all the ManageTable.
 
@@ -68,7 +68,7 @@
 
 ![Screenshot (199)](https://user-images.githubusercontent.com/87525355/153828228-5ae09d30-7874-4dfc-b825-0364aafa58da.png)
 
-### API for GET all ManageTable Details.
+###  GET all Table Details.
 
 * In the below GET API we are getting Details. In that, we are passing TableName.
 
@@ -100,7 +100,7 @@
 
 # Input Documents
 
-### API for Input Documents
+###  Input Documents
 
 * commit= true
   * This ensures that as soon as the index is updated, it is written to disk.
@@ -118,7 +118,7 @@
 
 ![Screenshot (221)](https://user-images.githubusercontent.com/87525355/154004477-858f584f-631c-45b3-8873-ed1f7342b56b.png)
 
-### API for NRT Input Documents
+### NRT Input Documents
 
 
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
