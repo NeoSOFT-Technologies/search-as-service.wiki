@@ -26,7 +26,7 @@ In **Create table** request, if we pass wrong input then we got error and that e
 
 ### UPDATE Table
 
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong name then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
+In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong name which is not present in table then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
 
 * Request
 ![Update table](https://user-images.githubusercontent.com/65208936/154289030-c0542e0b-1258-48ab-8065-69f086a310cf.png)
@@ -44,7 +44,7 @@ In **Delete table** request, if we try to delete already deleted table then we g
 
 ### Restore Table
 
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Exception Occured While Performing Restore Delete For Table in response
+In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong client id then got exception as "BAD_REQUEST" i.e Exception Occured While Performing Restore Delete For Table in response
 
 
 * Request and Response
@@ -53,7 +53,7 @@ In **Update table** request, if we pass wrong input then we got error and that e
 
 ### GET Table Info
 
-In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Table does not exist in response
+In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong client id then got exception as "BAD_REQUEST" i.e Table does not exist in response
 
 * Request and Response
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
