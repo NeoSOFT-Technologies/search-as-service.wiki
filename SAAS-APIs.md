@@ -60,7 +60,7 @@
 
 ###  GET Table Details.
 
-* In the below GET API we are getting Details. In that, we are passing TableName.
+* In the below GET API we are getting Details. In that, we are passing tableName and clientId.
 
 ![Screenshot (233)](https://user-images.githubusercontent.com/87525355/154016750-e7c83524-8175-4fe9-a482-0e4ef5531c80.png)
 
