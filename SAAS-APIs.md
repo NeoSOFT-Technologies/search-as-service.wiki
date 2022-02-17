@@ -65,6 +65,7 @@
 ![Screenshot (233)](https://user-images.githubusercontent.com/87525355/154016750-e7c83524-8175-4fe9-a482-0e4ef5531c80.png)
 
 * Response
+
   * For the successful response, the response body will return all the Details.
 
 ![Screenshot (234)](https://user-images.githubusercontent.com/87525355/154016996-f976515a-6c5e-473e-a2b5-834447433248.png)
