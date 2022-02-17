@@ -38,10 +38,9 @@ In **Update table** request, if we pass wrong input then we got error and that e
 
 In **Delete table** request, if we try to delete already deleted table then we got error and that error we handle this using the exception. In below images we are passing wrong table name then got exception as "BAD_REQUEST" i.e Table name For Client ID is Already Under Deletion in response
 
-* Request
+* Request and Response
 ![Delete table](https://user-images.githubusercontent.com/65208936/154291193-e9b92b73-a721-470d-9f31-a4bff9c6aa8d.png)
 
-* Response
 
 ### Restore Table
 
@@ -56,10 +55,5 @@ In **Update table** request, if we pass wrong input then we got error and that e
 
 In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" i.e Table does not exist in response
 
-* Request
+* Request and Response
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
-
-# Input Documents Exception Handling
-### Input Documents
-
-### NRT Input Documents
