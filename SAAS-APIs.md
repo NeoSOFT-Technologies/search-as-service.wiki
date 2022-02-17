@@ -2,7 +2,7 @@
 
 ### CREATE Table 
 
-* In the below post API we are creating ManageTable. In that, we are passing clientId and In the Request body passing tableName, schemaName, capacity planning(SKU), and attributes.
+* In the below post API we are creating a Table. In that, we are passing clientId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
 ![Screenshot (244)](https://user-images.githubusercontent.com/87525355/154415127-dd168497-cd06-4438-9c69-83dd53e4d7db.png)
 
