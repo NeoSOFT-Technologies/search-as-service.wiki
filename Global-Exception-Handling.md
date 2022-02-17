@@ -59,7 +59,7 @@ In **Get table Info** request, if we pass wrong input then we got error and that
 * Request
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
 
-# Input Document Resource
+# Input Documents
 ### Input Documents
 
 ### NRT Input Documents
