@@ -58,7 +58,7 @@
 ![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
 
 
-###  GET all Table Details.
+###  GET Table Details.
 
 * In the below GET API we are getting Details. In that, we are passing TableName.
 
