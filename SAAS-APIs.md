@@ -46,11 +46,11 @@
 
 ![Screenshot (239)](https://user-images.githubusercontent.com/87525355/154414538-de920189-59ae-4e52-adfa-62e6d11fb950.png))
 
-### GET all Table
+### GET Tables
 
 * In the below GET API we are getting all the ManageTable.
 
-![Screenshot (194)](https://user-images.githubusercontent.com/87525355/153826825-9e6f2a04-c4e8-4f14-8ec3-80c3600307bf.png)
+![Screenshot (241)](https://user-images.githubusercontent.com/87525355/154414773-e6439361-7e13-4395-a587-02cd70c9ab60.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
