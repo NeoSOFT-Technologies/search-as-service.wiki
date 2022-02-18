@@ -26,6 +26,12 @@
 
 ![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
 
+* For the Unsuccessful response, the response body will return a status code 400 with a status bad_request performed.
+
+
+
+![Screenshot (253)](https://user-images.githubusercontent.com/87525355/154656823-7fceb8f1-7a67-4c43-a1c6-bd7bee9a573f.png)
+
 
 ### DELETE Tables
 
