@@ -135,6 +135,10 @@
 
 ![Screenshot (221)](https://user-images.githubusercontent.com/87525355/154004477-858f584f-631c-45b3-8873-ed1f7342b56b.png)
 
+ * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
+
+![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
+
 ### NRT Input Documents
 
 
