@@ -62,7 +62,7 @@
 
 ![Screenshot (239)](https://user-images.githubusercontent.com/87525355/154414538-de920189-59ae-4e52-adfa-62e6d11fb950.png))
 
- * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that tdemo is not available for restoring.
+ * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that demo is not available for restoring.
 
 ![Screenshot (257)](https://user-images.githubusercontent.com/87525355/154657739-b13e903e-35ad-4582-8478-bf0bc73a5935.png)
 
@@ -89,6 +89,11 @@
   * For the successful response, the response body will return all the Details.
 
 ![Screenshot (234)](https://user-images.githubusercontent.com/87525355/154016996-f976515a-6c5e-473e-a2b5-834447433248.png)
+
+ * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
+
+![Screenshot (259)](https://user-images.githubusercontent.com/87525355/154658390-e9174058-e109-492b-8ecf-2b4468b82a03.png)
+
 
 ###  GET CapacityPlans
 
