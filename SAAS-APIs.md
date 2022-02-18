@@ -45,6 +45,12 @@
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
+
+
+* For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that table demoss For Client ID 1 Does Not Exist.
+
+![Screenshot (255)](https://user-images.githubusercontent.com/87525355/154657274-d72ed94f-01ce-454a-b111-13fbef4e3b43.png)
+
 ### Restore Tables
 
 * In the below PUT API we are restoring the deleted table by passing tableName and clientID.
