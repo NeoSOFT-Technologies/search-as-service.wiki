@@ -16,7 +16,7 @@ In **Create table** request, if we pass wrong input then we got 400 i.e. BAD_REQ
 ![Create table)](https://user-images.githubusercontent.com/65208936/154265539-f9ca379c-b837-461b-bc3f-9a8620fd193a.png)
 
 
-![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
+
 
 ### UPDATE Table
 
