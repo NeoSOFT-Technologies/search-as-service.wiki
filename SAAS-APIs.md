@@ -1,6 +1,6 @@
 # ManageTables APIs
 
-### CREATE Table 
+### CREATE Tables 
 
 * In the below post API we are creating a Table. In that, we are passing clientId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
@@ -11,7 +11,7 @@
 
 ![Screenshot (245)](https://user-images.githubusercontent.com/87525355/154415263-48934c3d-8dda-4b50-8a1a-8077c7f8fb6b.png)
 
-###  UPDATE Table
+###  UPDATE Tables
 
 * In the below PUT API, it is used to update the column of the table by passing tableName and the clientid.
 
@@ -23,7 +23,7 @@
 ![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
 
 
-### DELETE Table
+### DELETE Tables
 
 * In the below DELETE API we are deleting the table by passing tableName and clientID.
 
@@ -35,7 +35,7 @@
 
 ![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
 
-### Restore Table
+### Restore Tables
 
 * In the below PUT API we are restoring the deleted table by passing tableName and clientID.
 
