@@ -148,3 +148,7 @@
   * For the successful response In the response body, will return the status code, name, message.
 
 ![Screenshot (229)](https://user-images.githubusercontent.com/87525355/154012338-de74f44a-47a8-41c4-b6c0-2c5a7074b521.png)
+
+ * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
+
+![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
