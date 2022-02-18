@@ -11,6 +11,10 @@
 
 ![Screenshot (245)](https://user-images.githubusercontent.com/87525355/154415263-48934c3d-8dda-4b50-8a1a-8077c7f8fb6b.png)
 
+* For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that the REST operation could not be performed.
+
+![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
+
 ###  UPDATE Tables
 
 * In the below PUT API, it is used to update the column of the table by passing tableName and the clientid.
