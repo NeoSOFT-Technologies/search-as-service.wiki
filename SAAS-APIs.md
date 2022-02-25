@@ -4,7 +4,7 @@
 
 * In the below post API we are creating a Tables. In that, we are passing clientId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
-![Screenshot (244)](https://user-images.githubusercontent.com/87525355/154415127-dd168497-cd06-4438-9c69-83dd53e4d7db.png)
+![Screenshot (263)](https://user-images.githubusercontent.com/87525355/155661427-a7cd2855-f15b-47e0-ae6d-968f5620de88.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the clientID of the user.
