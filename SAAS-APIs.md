@@ -2,7 +2,7 @@
 
 ### CREATE Tables 
 
-* In the below post API we are creating a Tables. In that, we are passing clientId and In the Request body passing tableName, capacity planning(SKU), and columns.
+* In the below post API we are creating Tables. In that, we are passing tenantId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
 ![Screenshot (263)](https://user-images.githubusercontent.com/87525355/155661427-a7cd2855-f15b-47e0-ae6d-968f5620de88.png)
 
