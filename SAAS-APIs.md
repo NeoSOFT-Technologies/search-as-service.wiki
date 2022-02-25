@@ -17,7 +17,7 @@
 
 ###  UPDATE Tables
 
-* In the below PUT API, it is used to updates the column of the table by passing tableName and the clientid.
+* In the below PUT API, it is used to updates the column of the table by passing tableName and the tenantId.
 
 
 ![Screenshot (267)](https://user-images.githubusercontent.com/87525355/155668660-5d4601a3-abad-49e8-872c-b139afde6896.png)
@@ -36,15 +36,15 @@
 
 ### DELETE Tables
 
-* In the below DELETE API we are deleting the table by passing tableName and clientID.
+* In the below DELETE API we are deleting the table by passing tableName and tenantId .
 
-![Screenshot (207)](https://user-images.githubusercontent.com/87525355/153833726-6bf2771b-06fe-480d-997d-ffd81edb926e.png)
+![Screenshot (271)](https://user-images.githubusercontent.com/87525355/155669069-2b73c016-c9c8-4c94-a41e-b6bac962ce23.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is 
    deleted Successfully.
 
-![Screenshot (208)](https://user-images.githubusercontent.com/87525355/153833867-23ba161f-78b7-404e-8704-c37d0273d44a.png)
+![Screenshot (272)](https://user-images.githubusercontent.com/87525355/155669225-1e1055f0-862f-45fb-aa3c-ec503f25e19d.png)
 
 
 
