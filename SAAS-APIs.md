@@ -9,7 +9,7 @@
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the clientID of the user.
 
-![Screenshot (245)](https://user-images.githubusercontent.com/87525355/154415263-48934c3d-8dda-4b50-8a1a-8077c7f8fb6b.png)
+![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
 
 * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that the REST operation could not be performed.
 
