@@ -11,7 +11,7 @@
 
 ![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
 
-* For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that the REST operation could not be performed.
+* For the Unsuccessful response, the response body will return a status code 400 with a response message stating that the REST operation could not be performed.
 
 ![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
 
@@ -19,7 +19,8 @@
 
 * In the below PUT API, it is used to updates the column of the table by passing tableName and the clientid.
 
-![Screenshot (248)](https://user-images.githubusercontent.com/87525355/154415558-aa030e42-c429-4d40-9103-0eb25c685653.png)
+
+![Screenshot (267)](https://user-images.githubusercontent.com/87525355/155668660-5d4601a3-abad-49e8-872c-b139afde6896.png)
 
 * Response
    * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo is updated successfully.
