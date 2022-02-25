@@ -149,12 +149,12 @@
 
   
 
-![Screenshot (228)](https://user-images.githubusercontent.com/87525355/154012193-f5b993b2-2b1e-41eb-b525-ea001a5e0879.png)
+![Screenshot (289)](https://user-images.githubusercontent.com/87525355/155671228-81ad261e-ad8a-452a-911d-2ad38204030e.png)
 
 * Response
   * For the successful response In the response body, will return the status code, name, message.
 
-![Screenshot (229)](https://user-images.githubusercontent.com/87525355/154012338-de74f44a-47a8-41c4-b6c0-2c5a7074b521.png)
+![Screenshot (290)](https://user-images.githubusercontent.com/87525355/155671371-4c4c35a6-3ea6-45eb-94f2-98f112afabe8.png)
 
  * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
 
