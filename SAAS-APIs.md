@@ -7,7 +7,7 @@
 ![Screenshot (263)](https://user-images.githubusercontent.com/87525355/155661427-a7cd2855-f15b-47e0-ae6d-968f5620de88.png)
 
 * Response
-  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the clientID of the user.
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the tenantId of the user.
 
 ![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
 
