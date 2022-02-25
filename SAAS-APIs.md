@@ -83,13 +83,14 @@
 
 * In the below GET API we are getting Details. In that, we are passing tableName and tenantId.
 
-![Screenshot (233)](https://user-images.githubusercontent.com/87525355/154016750-e7c83524-8175-4fe9-a482-0e4ef5531c80.png)
+![Screenshot (281)](https://user-images.githubusercontent.com/87525355/155670124-ce7f53cf-5767-4ac8-8dd2-3d11a3436563.png)
 
 * Response
 
   * For the successful response, the response body will return all the Details.
 
-![Screenshot (234)](https://user-images.githubusercontent.com/87525355/154016996-f976515a-6c5e-473e-a2b5-834447433248.png)
+![Screenshot (282)](https://user-images.githubusercontent.com/87525355/155670222-2bdb20ca-fd84-4e73-b954-aef7acc733e9.png)
+
 
  * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
 
