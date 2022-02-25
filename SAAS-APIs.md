@@ -17,7 +17,7 @@
 
 ###  UPDATE Tables
 
-* In the below PUT API, it is used to update the column of the table by passing tableName and the clientid.
+* In the below PUT API, it is used to updates the column of the table by passing tableName and the clientid.
 
 ![Screenshot (248)](https://user-images.githubusercontent.com/87525355/154415558-aa030e42-c429-4d40-9103-0eb25c685653.png)
 
