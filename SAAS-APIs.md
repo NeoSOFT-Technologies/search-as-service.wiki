@@ -69,19 +69,19 @@
 
 ### GET Tables
 
-* In the below GET API we are getting the Table bypassing the clientId.
+* In the below GET API we are getting the Table bypassing the tenantId.
 
-![Screenshot (241)](https://user-images.githubusercontent.com/87525355/154414773-e6439361-7e13-4395-a587-02cd70c9ab60.png)
+![Screenshot (277)](https://user-images.githubusercontent.com/87525355/155669772-634d720b-e3c1-468a-b6ad-88935d81c0d4.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
 
-![Screenshot (195)](https://user-images.githubusercontent.com/87525355/153827233-1e422c58-7fd7-4024-9bab-dcf338357b9b.png)
+![Screenshot (278)](https://user-images.githubusercontent.com/87525355/155669956-841f72ed-bf6e-4f2b-8925-2a902fd39ab6.png)
 
 
 ###  GET Table Details.
 
-* In the below GET API we are getting Details. In that, we are passing tableName and clientId.
+* In the below GET API we are getting Details. In that, we are passing tableName and tenantId.
 
 ![Screenshot (233)](https://user-images.githubusercontent.com/87525355/154016750-e7c83524-8175-4fe9-a482-0e4ef5531c80.png)
 
