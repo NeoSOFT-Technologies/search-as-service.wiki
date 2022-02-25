@@ -54,9 +54,9 @@
 
 ### Restore Tables
 
-* In the below PUT API we are restoring the deleted table by passing tableName and clientID.
+* In the below PUT API we are restoring the deleted table by passing tableName and tenantId.
 
-![Screenshot (238)](https://user-images.githubusercontent.com/87525355/154414409-12d7a054-e83d-42de-b8f1-b62c35f134bb.png)
+![Screenshot (274)](https://user-images.githubusercontent.com/87525355/155669521-27a8f72b-1a98-42db-b64e-08e6b70064eb.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo restore Successfully.  
