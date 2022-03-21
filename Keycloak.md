@@ -3,15 +3,15 @@ Keycloak is an open source Identity and Access Management solution. Add authenti
 
 # Steps to install Keycloak
 
-### 1. Before you start :
+### 1. Before you start 
 Make sure you have JDK 11 or newer version installed or you can download it from [[https://www.oracle.com/in/java/technologies/javase/jdk11-archive-downloads.html | jdk 11.0.10]].
 
-### 2. Download Keycloak :
+### 2. Download Keycloak 
 To download and extract keycloak-16.1.0.zip from the Keycloak website.
 
 [[https://www.keycloak.org/archive/downloads-16.1.0.html|keycloak-16.1.0]]
 
-### 3. Start Keycloak : 
+### 3. Start Keycloak 
 From a terminal open the directory keycloak-16.1.0/bin, then to start Keycloak run the following command. 
 
 ```C:\Keycloak\keycloak-16.1.0\bin>standalone.bat```
