@@ -26,7 +26,7 @@ From a terminal open the directory keycloak-16.1.0/bin, then to start Keycloak r
 Go to the [[http://localhost:8080/admin|links-admin-console]] and login with the username and password
 you created earlier.
 
-## > Create a realm
+## 1. Create a realm
 
 A realm in Keycloak is the equivalent of a tenant. It allows creating isolated groups of applications and users. By default
 there is a single realm in Keycloak called `Master`. This is dedicated to manage Keycloak and should not be used for
@@ -46,7 +46,7 @@ Let's create our first realm.
 
 ![create realm](https://user-images.githubusercontent.com/65208936/158318386-92f864f4-2350-4444-9a18-2e1e56b663b4.png)
 
-## Create a client
+## 2. Create a client
 Initially there are no client in a new realm, so let's create one:
 
 * Open the link [[http://localhost:8080/auth/admin|links-admin-console]] and select newly created realm
@@ -77,7 +77,7 @@ Initially there are no client in a new realm, so let's create one:
 * Copy `Secret` key and paste it on `application.yml` file
 
 
-## Create a user
+## 3. Create a user
 
 Initially there are no users in a new realm, so let's create one:
 
