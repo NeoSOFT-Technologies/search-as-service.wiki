@@ -17,8 +17,7 @@ From a terminal open the directory keycloak-16.1.0/bin, then to start Keycloak r
 ```C:\Keycloak\keycloak-16.1.0\bin>standalone.bat```
 
 # Create an Admin User
-*  Keycloak does not come with a default admin user, which means before you can start using Keycloak you need to create
-*  an admin user.
+*  Keycloak does not come with a default admin user, which means before you can start using Keycloak you need to create an admin user.
 
 * To do this open **[[localhost:8080/auth|]]**, then fill in the form with your preferred username and password.
 
