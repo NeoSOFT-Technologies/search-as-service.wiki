@@ -8,11 +8,11 @@
 
 Here we are generate JWT token and for that we are passing username and password which created in keycloak User section.
 
-## * **Request**
+* ## **Request**
 
 ![JWT Request](https://user-images.githubusercontent.com/65208936/159251631-5d69d709-3d0f-451c-9aac-3943049580a4.png)
 
-## * **Response**
+## **Response**
 
 ![JWT Response](https://user-images.githubusercontent.com/65208936/158611787-242866ef-4305-4176-b67e-e8e35a426757.png)
 
