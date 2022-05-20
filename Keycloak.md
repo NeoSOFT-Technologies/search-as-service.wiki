@@ -26,7 +26,7 @@ From a terminal open the directory keycloak-16.1.0/bin, then to start Keycloak r
 Go to the [[http://localhost:8080/admin|links-admin-console]] and login with the username and password
 you created earlier.
 
-# Create a realm
+## > Create a realm
 
 A realm in Keycloak is the equivalent of a tenant. It allows creating isolated groups of applications and users. By default
 there is a single realm in Keycloak called `Master`. This is dedicated to manage Keycloak and should not be used for
