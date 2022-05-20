@@ -18,7 +18,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 # ManageTables APIs
 
-### CREATE Tables 
+### 1. CREATE Table 
 
 * In the below post API we are creating Tables. In that, we are passing tenantId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
@@ -33,7 +33,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
 
-###  UPDATE Tables
+###  2. UPDATE Table
 
 * In the below PUT API, it is used to updates the column of the table by passing tableName and the tenantId.
 
@@ -52,7 +52,7 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (253)](https://user-images.githubusercontent.com/87525355/154656823-7fceb8f1-7a67-4c43-a1c6-bd7bee9a573f.png)
 
 
-### DELETE Tables
+### 3. DELETE Table
 
 * In the below DELETE API we are deleting the table by passing tableName and tenantId .
 
@@ -70,7 +70,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (255)](https://user-images.githubusercontent.com/87525355/154657274-d72ed94f-01ce-454a-b111-13fbef4e3b43.png)
 
-### Restore Tables
+### 4. Restore Table
 
 * In the below PUT API we are restoring the deleted table by passing tableName and tenantId.
 
@@ -85,7 +85,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (257)](https://user-images.githubusercontent.com/87525355/154657739-b13e903e-35ad-4582-8478-bf0bc73a5935.png)
 
-### GET Tables
+### 5. GET Tables
 
 * In the below GET API we are getting the Table bypassing the tenantId.
 
@@ -97,7 +97,7 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (278)](https://user-images.githubusercontent.com/87525355/155669956-841f72ed-bf6e-4f2b-8925-2a902fd39ab6.png)
 
 
-###  GET Table Details.
+###  6. GET Table Details.
 
 * In the below GET API we are getting Details. In that, we are passing tableName and tenantId.
 
@@ -115,7 +115,7 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (259)](https://user-images.githubusercontent.com/87525355/154658390-e9174058-e109-492b-8ecf-2b4468b82a03.png)
 
 
-###  GET CapacityPlans
+###  7. GET CapacityPlans
 
 * In the below GET API we are getting all the capacity plans by executing a query.
 
