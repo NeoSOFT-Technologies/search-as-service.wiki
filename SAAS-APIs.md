@@ -139,9 +139,9 @@ Here we are generate JWT token and for that we are passing username and password
 
 ###  1. Input Documents API
 
-* commit= true
+*** commit= true**
   * This ensures that as soon as the index is updated, it is written to disk.
-* Softcommit= true 
+*** Softcommit= true **
   * Solr makes changes to Lucene quickly, but does not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
 
