@@ -55,5 +55,5 @@ In **Update table** request, if we pass wrong input then we got error and that e
 
 In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong client id then got exception as "BAD_REQUEST" i.e Table does not exist in response
 
-* **Request API and Exception Response**<br/>
+* **Request API and Exception Response**  
 ![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
