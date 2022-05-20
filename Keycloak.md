@@ -114,8 +114,8 @@ keycloak:
   public-client: false
 ```
 
-**realm** - realm name which you created
+* **realm** - realm name which you created
 
-**credentials** - you have to provide secret key as JWT token
+* **credentials** - you have to provide secret key as JWT token
 
-**resource** - client id
+* **resource** - client id
