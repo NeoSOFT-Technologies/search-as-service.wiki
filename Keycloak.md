@@ -1,5 +1,5 @@
 # Description
-Keycloak is an open source Identity and Access Management solution. Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentication, user management, fine-grained authorization, and more.
+* Keycloak is an open source Identity and Access Management solution. Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentication, user management, fine-grained authorization, and more.
 
 # Steps to install Keycloak
 
