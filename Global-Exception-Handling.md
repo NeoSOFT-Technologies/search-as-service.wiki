@@ -16,11 +16,11 @@ The advantage of global exception handling is all the code necessary for handlin
 
 In **Create table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" in response
 
-* **Request**
+* **Request API**
 
 ![Create table](https://user-images.githubusercontent.com/65208936/154263204-b7f7285d-91f7-49f4-b882-1e3cf44bf113.png)
 
-* Response
+* **Exception Response**
 
 ![Create table)](https://user-images.githubusercontent.com/65208936/154265539-f9ca379c-b837-461b-bc3f-9a8620fd193a.png)
 
