@@ -102,9 +102,17 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
 
-* **Exception Response:**
+* **Exception Response**
 
 ![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
 
 ### 8. Wrong Data Type
 * The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170239989-d8c22f13-98a5-498f-b1be-2c832804ec1b.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170240178-c1c2a308-d52e-4c52-999a-8f174f3e15a0.png)
+
