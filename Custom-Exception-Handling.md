@@ -37,3 +37,4 @@ HTTP Status Code | Error Message | HTTP Status
 
 
 ### INVALID_TABLE_NAME
+* The Invalid Table Name Exception is thrown when we provide table name with special characters in it while creating a new table.
