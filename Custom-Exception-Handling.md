@@ -68,7 +68,6 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170235553-9c0f202d-e1e4-48c7-949a-85362fde1ba4.png)
 
-
 ### 4. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
 * **Request API**
@@ -91,6 +90,13 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 6. Table Already Exists
 * The Table Already Exists Exception is thrown when we create a new table having same name and tenant id as of the already existing table.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170237834-d4086f7f-c728-47c4-93e8-dc4ce9f37705.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170237949-ba47eb54-ea8d-447f-ae36-786500776d0d.png)
 
 ### 7. Invalid Column Name
 * The Invalid Column Name Exception is thrown when we provide column name other than the alphanumeric format while performing create table.
