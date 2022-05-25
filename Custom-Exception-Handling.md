@@ -37,15 +37,6 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 1. Invalid Table Name
 * The Invalid Table Name Exception is thrown when we provide table name with special characters in it while creating a new table.
-* **Request API** 
-
-![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
-
-* **Exception Response:**
-
-![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
-
-
 ### 2. Invalid Sku Name
 * The Invalid Sku Name Exception is thrown while we provide any plan other than the already predefined plans while creating a new table.
 * **Request API**
@@ -100,6 +91,13 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 7. Invalid Column Name
 * The Invalid Column Name Exception is thrown when we provide column name other than the alphanumeric format while performing create table.
+* **Request API** 
+
+![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
+
+* **Exception Response:**
+
+![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
 
 ### 8. Wrong Data Type
 * The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
