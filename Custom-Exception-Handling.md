@@ -39,7 +39,7 @@ HTTP Status Code | Error Message | HTTP Status
 * The Invalid Table Name Exception is thrown when we provide table name with special characters in it while creating a new table.
 * **Create Table Request API** 
 
-![image](https://user-images.githubusercontent.com/52093993/170219520-03e8411d-6152-4c82-a6b4-7e047d49dd21.png)
+![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
 
 * **Exception Response:**
 
