@@ -14,7 +14,7 @@ The Advantages of Custom Exception are as follows:
 * Ease in Debugging
 
 ### Types Of Custom Exceptions
-
+* The Types of Custom Exceptions are as follows:
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cafb4fc6-7fff-6f41-2227-4ca10ba4f99e"><div dir="ltr" style="margin-left:0pt;" align="center">
