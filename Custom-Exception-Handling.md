@@ -45,8 +45,8 @@ HTTP Status Code | Error Message | HTTP Status
 
 * **Response:**
 
+![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
 
-![image](https://user-images.githubusercontent.com/52093993/170217369-0ad1129c-b63b-4e1e-8e3a-7d1315a57ea7.png)
 
 ### 2. Invalid Sku Name
 * The Invalid Sku Name Exception is thrown while we provide any plan other than the already predefined plans while creating a new table.
