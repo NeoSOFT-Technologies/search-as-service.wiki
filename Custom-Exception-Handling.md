@@ -60,7 +60,6 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 3. Invalid Input Json
 * The Invalid Input Json Exception is thrown when we are inserting some data which is in improper format or structure.
-
 * **Request API**
 
 ![image](https://user-images.githubusercontent.com/52093993/170234802-75c2c63b-3969-4661-81b1-29dc45fbd5f1.png)
