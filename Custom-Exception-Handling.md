@@ -53,13 +53,18 @@ HTTP Status Code | Error Message | HTTP Status
 ![image](https://user-images.githubusercontent.com/52093993/170218448-e78df86b-28ba-48a8-9dc1-f6583c7a0983.png)
 
 
-* **Exception Response:**
+* **Exception Response**
 
 ![image](https://user-images.githubusercontent.com/52093993/170218688-77d82e23-f9bd-471b-b203-9ea381897239.png)
 
 
 ### 3. Invalid Input Json
 * The Invalid Input Json Exception is thrown when we are inserting some data which is in improper format or structure.
+
+* **Insert Data Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170234802-75c2c63b-3969-4661-81b1-29dc45fbd5f1.png)
+
 
 ### 4. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
