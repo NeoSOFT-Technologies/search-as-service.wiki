@@ -81,6 +81,13 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 5. Table Not Under Deletion
 * The Table Not Under Deletion Exception is thrown when we are performing restoration of a table which is not under deletion.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170237262-59fe7b0f-7b4a-4393-90bb-03d1af40a373.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170237373-762d0cce-36f9-4dd9-acdf-06590855af21.png)
 
 ### 6. Table Already Exists
 * The Table Already Exists Exception is thrown when we create a new table having same name and tenant id as of the already existing table.
