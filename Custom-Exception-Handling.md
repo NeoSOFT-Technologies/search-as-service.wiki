@@ -65,6 +65,7 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170234802-75c2c63b-3969-4661-81b1-29dc45fbd5f1.png)
 
+* **Exception Response**
 
 ### 4. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
