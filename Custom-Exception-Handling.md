@@ -37,7 +37,7 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 1. Invalid Table Name
 * The Invalid Table Name Exception is thrown when we provide table name with special characters in it while creating a new table.
-* **Create Table Request API** 
+* **Request API** 
 
 ![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
 
@@ -48,7 +48,7 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 2. Invalid Sku Name
 * The Invalid Sku Name Exception is thrown while we provide any plan other than the already predefined plans while creating a new table.
-* **Create Table Request API**
+* **Request API**
 
 ![image](https://user-images.githubusercontent.com/52093993/170218448-e78df86b-28ba-48a8-9dc1-f6583c7a0983.png)
 
@@ -61,7 +61,7 @@ HTTP Status Code | Error Message | HTTP Status
 ### 3. Invalid Input Json
 * The Invalid Input Json Exception is thrown when we are inserting some data which is in improper format or structure.
 
-* **Insert Data Request API**
+* **Request API**
 
 ![image](https://user-images.githubusercontent.com/52093993/170234802-75c2c63b-3969-4661-81b1-29dc45fbd5f1.png)
 
