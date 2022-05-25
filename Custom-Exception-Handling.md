@@ -71,6 +71,14 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 4. Table Not Found
 * The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170236319-5dbefe7e-cfc9-4c1f-8e1b-8e346b1486ce.png)
+
+* **Exception Response**
+
+
+
 
 ### 5. Table Not Under Deletion
 * The Table Not Under Deletion Exception is thrown when we are performing restoration of a table which is not under deletion.
