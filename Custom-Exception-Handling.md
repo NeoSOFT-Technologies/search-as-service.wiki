@@ -51,10 +51,10 @@ HTTP Status Code | Error Message | HTTP Status
 * The Table Not Under Deletion Exception is thrown when we are performing restoration of a table which is not under deletion.
 
 ### 6. Table Already Exists
-The Table Already Exists Exception is thrown when we create a new table having same name and tenant id as of the already existing table.
+* The Table Already Exists Exception is thrown when we create a new table having same name and tenant id as of the already existing table.
 
 ### 7. Invalid Column Name
-The Invalid Column Name Exception is thrown when we provide column name other than the alphanumeric format while performing create table.
+* The Invalid Column Name Exception is thrown when we provide column name other than the alphanumeric format while performing create table.
 
 ### 8. Wrong Data Type
-The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
+* The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
