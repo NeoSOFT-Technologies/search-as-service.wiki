@@ -29,7 +29,7 @@ HTTP Status Code | Error Message | HTTP Status
 109 | not under deletion | TABLE_NOT_UNDER_DELETION
 110 | already exists | TABLE_ALREADY_EXISTS
 111 | invalid column name provided | INVALID_COLUMN_NAME
-
+112 | wrong datatype selected for non multivalued field | WRONG_DATA_TYPE
 </div></b><!--EndFragment-->
 </body>
 </html>
