@@ -41,7 +41,6 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170219222-64c3be51-4d0a-493e-a258-ff45607c532f.png)
 
-
 * **Exception Response:**
 
 ![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
