@@ -110,7 +110,7 @@ HTTP Status Code | Error Message | HTTP Status
 * The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
 * **Request API**
 
-![image](https://user-images.githubusercontent.com/52093993/170240335-e085013d-7bfd-49cf-93b2-2c48ccfd3e51.png)
+![image](https://user-images.githubusercontent.com/52093993/170240537-a885521a-c23f-4d82-9728-e2ade8a0bbd3.png)
 
 * **Exception Response**
 
