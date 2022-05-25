@@ -12,3 +12,24 @@ The Advantages of Custom Exception are as follows:
 * Greater Code Usability
 * Improved Exception Handling
 * Ease in Debugging
+
+### Types Of Custom Exceptions
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cafb4fc6-7fff-6f41-2227-4ca10ba4f99e"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+HTTP Status Code | Error Message | HTTP Status
+-- | -- | --
+101 | invalid table name | INVALID_TABLE_NAME
+102 | invalid SKU name | INVALID_SKU_NAME
+105 | invalid json input or json format | INVALID_INPUT_JSON
+107 | under deletion process | UNDER_DELETION_PROCESS
+108 | does not exist | TABLE_NOT_FOUND
+109 | not under deletion | TABLE_NOT_UNDER_DELETION
+110 | already exists | TABLE_ALREADY_EXISTS
+111 | invalid column name provided | INVALID_COLUMN_NAME
+
+</div></b><!--EndFragment-->
+</body>
+</html>
