@@ -67,7 +67,7 @@ HTTP Status Code | Error Message | HTTP Status
 
 * **Exception Response**
 
-![image](https://user-images.githubusercontent.com/52093993/170235435-709d92c2-b517-47c3-a3d1-5cd72d74e467.png)
+![image](https://user-images.githubusercontent.com/52093993/170235553-9c0f202d-e1e4-48c7-949a-85362fde1ba4.png)
 
 
 ### 4. Table Not Found
