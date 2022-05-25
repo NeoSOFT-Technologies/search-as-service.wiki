@@ -33,3 +33,5 @@ HTTP Status Code | Error Message | HTTP Status
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+### INVALID_TABLE_NAME
