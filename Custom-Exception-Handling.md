@@ -77,8 +77,7 @@ HTTP Status Code | Error Message | HTTP Status
 
 * **Exception Response**
 
-
-
+![image](https://user-images.githubusercontent.com/52093993/170236619-b2030d1e-5337-4f4e-b5d5-3a2dd88c1f1e.png)
 
 ### 5. Table Not Under Deletion
 * The Table Not Under Deletion Exception is thrown when we are performing restoration of a table which is not under deletion.
