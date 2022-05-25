@@ -43,3 +43,6 @@ HTTP Status Code | Error Message | HTTP Status
 
 ### 3. Invalid Input Json
 * The Invalid Input Json Exception is thrown when we are inserting some data which is in improper format or it does not matches the table's schema structure.
+
+### 3. Table Not Found
+* The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
