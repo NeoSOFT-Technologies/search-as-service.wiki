@@ -25,9 +25,9 @@ Here we are generate JWT token and for that we are passing username and password
 ![image](https://user-images.githubusercontent.com/52093993/170495879-1261aa64-576a-409e-af8e-2538413b8bdf.png)
 
 * Response
-  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the tenantId of the user.
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table is been created successfully.
 
-![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
+![image](https://user-images.githubusercontent.com/52093993/170496739-16d88382-1568-435a-bc56-1ffa83234299.png)
 
 * For the Unsuccessful response, if we create an table having the same name as one of the tables under deletion process then ,the response body will return a status code 400 with a response message stating that the table with same name is under deletion.
 
