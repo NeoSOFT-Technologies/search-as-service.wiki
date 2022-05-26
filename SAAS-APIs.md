@@ -132,8 +132,7 @@ t
 
 * In the below GET API we would be getting the list of all tables which is been initialized or is under deletion. This API contains same pagination implementation as above for the get all tables.
 
-* **Response**
-  * For the successful response In the response body, will return the status code, name, message.
+* **Response** * For the successful response In the response body, will return the status code, name, message.
 # Input Documents
 
 ###  1. Input Documents API
