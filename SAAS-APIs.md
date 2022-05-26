@@ -140,7 +140,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (286)](https://user-images.githubusercontent.com/87525355/155671014-3651331a-41da-4b93-8623-ff8160a20940.png)
 
- * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
+ * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 400 with response message stating that Table is not found.
 
 ![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
 
@@ -149,8 +149,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
 
-  
-
+ 
 ![Screenshot (289)](https://user-images.githubusercontent.com/87525355/155671228-81ad261e-ad8a-452a-911d-2ad38204030e.png)
 
 * **Response**
@@ -158,6 +157,6 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (290)](https://user-images.githubusercontent.com/87525355/155671371-4c4c35a6-3ea6-45eb-94f2-98f112afabe8.png)
 
- * For the Unsuccessful response, the response body will return a status code 400 with a responseMessage stating that Table: demo, does not exist.
+ * For the Unsuccessful response, if the provided data for insertion process is not valid or of required form then mthe response body will return a status code 400 along with response message stating invalid input format.
 
 ![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
