@@ -121,15 +121,19 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
 
-###  7. GET All Tables API
+###  8. GET All Tables API
 
 * In the below GET API we would be getting the list of all tables stored in the server. This API has pagination implemented , in which the default values for Page Number and Size is 1 and 5 respectively which we can be changed as per requirement. 
 
 * Response
-
    * For the successful response, it will return status code as 200 , along with the success message, and the table list which are present in solr.
 
-###  7. GET All Deleted Tables API
+###  9. GET All Deleted Tables API
+
+* In the below GET API we would be getting the list of all tables which is been initialized or is under deletion. This API contains same pagination implementation as above for the get all tables.
+
+* Response
+   * For the successful response, it will return status code as 200 , along with the success message, and the table list which are in deletion process.
 # Input Documents
 
 ###  1. Input Documents API
