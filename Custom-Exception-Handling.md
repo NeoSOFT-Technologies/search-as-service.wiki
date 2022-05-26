@@ -115,4 +115,5 @@ HTTP Status Code | Error Message | HTTP Status
 * **Exception Response**
 
 ![image](https://user-images.githubusercontent.com/52093993/170240178-c1c2a308-d52e-4c52-999a-8f174f3e15a0.png)
+![11](https://user-images.githubusercontent.com/52093993/170479127-24392e95-8944-4c9d-b369-2558fa35568e.png)
 
