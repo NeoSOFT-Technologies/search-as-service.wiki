@@ -116,7 +116,6 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (187)](https://user-images.githubusercontent.com/87525355/153822926-5bd0f199-3233-43db-8f2a-008d1dde4716.png)
 
 * Response
-
    * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans which are present in solr.
 
 ![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
