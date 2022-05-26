@@ -10,7 +10,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * **Request**
 
-![JWT Request](https://user-images.githubusercontent.com/65208936/159251631-5d69d709-3d0f-451c-9aac-3943049580a4.png)
+![image](https://user-images.githubusercontent.com/52093993/170483550-cdce105c-d315-4ef6-be39-c326ba3fe9d3.png)
 
 * **Response**
 
