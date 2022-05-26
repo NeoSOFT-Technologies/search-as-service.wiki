@@ -29,7 +29,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
 
-* For the Unsuccessful response, the response body will return a status code 400 with a response message stating that the REST operation could not be performed.
+* For the Unsuccessful response, if we attempt to create a table and there occurs some connection issue by the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
 
 ![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
 
