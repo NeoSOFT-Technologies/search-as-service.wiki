@@ -47,7 +47,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 108 with a status Under Deletion.
 
-![Screenshot (253)](https://user-images.githubusercontent.com/87525355/154656823-7fceb8f1-7a67-4c43-a1c6-bd7bee9a573f.png)
+![image](https://user-images.githubusercontent.com/52093993/170497405-d3369efa-5089-4119-b71a-599fe51eb00b.png)
 
 
 ### 3. DELETE Table API
