@@ -116,5 +116,4 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170240178-c1c2a308-d52e-4c52-999a-8f174f3e15a0.png)
 
-![Screenshot (677)](https://user-images.githubusercontent.com/52093993/170479358-8a168405-d254-4016-9ebf-5c6c37c80001.png)
 
