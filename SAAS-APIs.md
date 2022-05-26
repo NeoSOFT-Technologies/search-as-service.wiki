@@ -29,7 +29,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170496739-16d88382-1568-435a-bc56-1ffa83234299.png)
 
-* For the Unsuccessful response, if we create an table having the same name as one of the tables under deletion process then ,the response body will return a status code 400 with a response message stating that the table with same name is under deletion.
+* For the Unsuccessful response, if we create an table having the same name as one of the tables under deletion process then ,the response body will return a status code 107 with a response message stating that the table with same name is under deletion.
 
 ![image](https://user-images.githubusercontent.com/52093993/170497186-20eeda7c-bcdd-4eb3-98e9-0eaffa17f92a.png)
 
@@ -44,7 +44,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170502698-d6e6f562-5df7-4a50-bf89-25511db8b13d.png)
 
-* For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 108 with a status Under Deletion.
+* For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 107 with a status Under Deletion.
 
 ![image](https://user-images.githubusercontent.com/52093993/170497405-d3369efa-5089-4119-b71a-599fe51eb00b.png)
 
@@ -56,12 +56,12 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (271)](https://user-images.githubusercontent.com/87525355/155669069-2b73c016-c9c8-4c94-a41e-b6bac962ce23.png)
 
 * **Response**
-  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is 
+  * For the successful response, the response body will return a status code 200, with a response message stating that the table having name demo is 
    deleted Successfully.
 
 ![Screenshot (272)](https://user-images.githubusercontent.com/87525355/155669225-1e1055f0-862f-45fb-aa3c-ec503f25e19d.png)
 
-* For the Unsuccessful response, if we initialize a table for deletion which does not exist on the server then ,the response body will return a status code 107 along with a message stating that table demoss For TenantID 1 Not Found.
+* For the Unsuccessful response, if we initialize a table for deletion which does not exist on the server then ,the response body will return a status code 108 along with a message stating that table demoss For TenantID 1 is Not Found.
 
 ![image](https://user-images.githubusercontent.com/52093993/170497559-98ddfdf3-7ba5-474b-8d3e-e49d325c029f.png)
 
@@ -76,7 +76,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170501996-7fda6dcc-077a-4e89-b33b-15c403f79db1.png)
 
- * For the Unsuccessful response, if we perform restoration of table which is not under deletion then , the response body will return a status code 100, along with a message that the table demo is not under deletion.
+ * For the Unsuccessful response, if we perform restoration of table which is not under deletion then , the response body will return a status code 109, and a message that the table demo is not under deletion.
 
 ![image](https://user-images.githubusercontent.com/52093993/170497711-92c234e2-5e36-422a-af1d-6eb3658b5c62.png)
 
@@ -154,11 +154,11 @@ Here we are generate JWT token and for that we are passing username and password
 ![image](https://user-images.githubusercontent.com/52093993/170501661-f7d919a1-592b-460f-9284-357fea53e933.png)
 
 * **Response**
-  * For the successful response In the response body, will return the status code, name, message.
+  * For the successful response In the response body, will return the status code, and a success message stating that data is been inserted.
 
 ![image](https://user-images.githubusercontent.com/52093993/170501706-62c332f1-c615-49a9-a147-9f3dedfe4bb1.png)
 
- * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 108 with response message stating that Table is not found.
+ * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 108 with response message stating that the Table is not found.
 
 ![image](https://user-images.githubusercontent.com/52093993/170501533-8e678078-5e6a-4c62-93e6-a2a29989572f.png)
 
@@ -169,7 +169,7 @@ Here we are generate JWT token and for that we are passing username and password
 ![image](https://user-images.githubusercontent.com/52093993/170501131-f56ef294-1704-45da-99f8-6d464ab8d61f.png)
 
 * **Response**
-  * For the successful response In the response body, will return the status code, name, message.
+  * For the successful response In the response body, will return the status code, and a success message stating that data is been added successfully.
 
 ![image](https://user-images.githubusercontent.com/52093993/170501181-337a0f64-93f7-41f6-9950-f4e32caf8f57.png)
 
