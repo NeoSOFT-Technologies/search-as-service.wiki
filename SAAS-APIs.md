@@ -24,7 +24,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170495879-1261aa64-576a-409e-af8e-2538413b8bdf.png)
 
-* Response
+* **Response**
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table is been created successfully.
 
 ![image](https://user-images.githubusercontent.com/52093993/170496739-16d88382-1568-435a-bc56-1ffa83234299.png)
@@ -37,13 +37,12 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below PUT API, it is used to updates the column of the table by passing tableName and the tenantId.
 
+![image](https://user-images.githubusercontent.com/52093993/170502512-e79ce9b6-b685-45a1-ae78-efb1b7a735ab.png)
 
-![Screenshot (267)](https://user-images.githubusercontent.com/87525355/155668660-5d4601a3-abad-49e8-872c-b139afde6896.png)
-
-* Response
+* **Response**
    * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo is updated successfully.
 
-![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
+![image](https://user-images.githubusercontent.com/52093993/170502698-d6e6f562-5df7-4a50-bf89-25511db8b13d.png)
 
 * For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 108 with a status Under Deletion.
 
@@ -56,7 +55,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (271)](https://user-images.githubusercontent.com/87525355/155669069-2b73c016-c9c8-4c94-a41e-b6bac962ce23.png)
 
-* Response
+* **Response**
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo is 
    deleted Successfully.
 
@@ -70,12 +69,12 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below PUT API we are restoring the deleted table by passing tableName and tenantId for the table under deletion.
 
-![Screenshot (274)](https://user-images.githubusercontent.com/87525355/155669521-27a8f72b-1a98-42db-b64e-08e6b70064eb.png)
+![image](https://user-images.githubusercontent.com/52093993/170501947-28c2f9c7-e243-45db-99ff-e1937679cdc3.png)
 
-* Response
+* **Response**
   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo restore Successfully.  
 
-![Screenshot (239)](https://user-images.githubusercontent.com/87525355/154414538-de920189-59ae-4e52-adfa-62e6d11fb950.png))
+![image](https://user-images.githubusercontent.com/52093993/170501996-7fda6dcc-077a-4e89-b33b-15c403f79db1.png)
 
  * For the Unsuccessful response, if we perform restoration of table which is not under deletion then , the response body will return a status code 100, along with a message that the table demo is not under deletion.
 
@@ -87,7 +86,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170498223-c36e8b2a-2550-4f1c-8573-13333f901dd8.png)
 
-* Response
+* **Response**
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
 
 ![image](https://user-images.githubusercontent.com/52093993/170498336-5e7a81c8-0a38-45ad-b41e-c5d78fa3ce8f.png)
@@ -99,7 +98,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170498492-79183622-97cb-46a2-ab45-3d9bc4eba5fe.png)
 
-* Response
+* **Response**
   * For the successful response, the response body will return all the Details.
 
 ![image](https://user-images.githubusercontent.com/52093993/170498540-8552a650-775a-4e56-9f33-a8d44d1962d6.png)
@@ -115,7 +114,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![image](https://user-images.githubusercontent.com/52093993/170498615-9e92d638-3fe8-46cb-91a4-6ae6e1b48609.png)
 
-* Response
+* **Response**
    * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans available from the server side.
 
 ![image](https://user-images.githubusercontent.com/52093993/170498820-80ba9bb2-1f0b-4543-953f-89f2708d81f8.png)
@@ -152,31 +151,28 @@ Here we are generate JWT token and for that we are passing username and password
   * Solr makes changes to Lucene quickly, but does not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
 
-![Screenshot (285)](https://user-images.githubusercontent.com/87525355/155670821-18c5a1a7-bf2d-410f-9d35-20f8d59b2359.png)
-
+![image](https://user-images.githubusercontent.com/52093993/170501661-f7d919a1-592b-460f-9284-357fea53e933.png)
 
 * **Response**
   * For the successful response In the response body, will return the status code, name, message.
 
-![Screenshot (286)](https://user-images.githubusercontent.com/87525355/155671014-3651331a-41da-4b93-8623-ff8160a20940.png)
+![image](https://user-images.githubusercontent.com/52093993/170501706-62c332f1-c615-49a9-a147-9f3dedfe4bb1.png)
 
- * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 400 with response message stating that Table is not found.
+ * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 108 with response message stating that Table is not found.
 
-![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
+![image](https://user-images.githubusercontent.com/52093993/170501533-8e678078-5e6a-4c62-93e6-a2a29989572f.png)
 
 ### 2. NRT Input Documents API
 
-
 * In below POST API for input documents. In that, we are passing table names and near real time (NRT).
 
- 
-![Screenshot (289)](https://user-images.githubusercontent.com/87525355/155671228-81ad261e-ad8a-452a-911d-2ad38204030e.png)
+![image](https://user-images.githubusercontent.com/52093993/170501131-f56ef294-1704-45da-99f8-6d464ab8d61f.png)
 
 * **Response**
   * For the successful response In the response body, will return the status code, name, message.
 
-![Screenshot (290)](https://user-images.githubusercontent.com/87525355/155671371-4c4c35a6-3ea6-45eb-94f2-98f112afabe8.png)
+![image](https://user-images.githubusercontent.com/52093993/170501181-337a0f64-93f7-41f6-9950-f4e32caf8f57.png)
 
- * For the Unsuccessful response, if the provided data for insertion process is not valid or of required form then mthe response body will return a status code 400 along with response message stating invalid input format.
+ * For the Unsuccessful response, if the provided data for insertion process is not valid or of required form then the response body will return a status code 105 along with response message stating invalid input format.
 
-![Screenshot (261)](https://user-images.githubusercontent.com/87525355/154658930-978afb65-2830-4991-9363-38faf82ec140.png)
+![image](https://user-images.githubusercontent.com/52093993/170501267-1f81e7e8-5023-4146-825a-e0cd74f59ed8.png)
