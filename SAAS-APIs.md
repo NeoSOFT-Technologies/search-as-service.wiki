@@ -135,8 +135,13 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below GET API we would be getting the list of all tables which is been initialized or is under deletion. This API contains same pagination implementation as above for the get all tables.
 
+![image](https://user-images.githubusercontent.com/52093993/170499437-f5508fd6-07f5-44d9-8db9-f68250c4e0ce.png)
+
 * **Response** 
   * For the successful response In the response body, will return the status code as 200 ,along with success message and tables which are in deletion process
+
+![image](https://user-images.githubusercontent.com/52093993/170499526-a9aa6c1f-d668-4527-b028-e73b040124fa.png)
+
 # Input Documents
 
 ###  1. Input Documents API
