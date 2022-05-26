@@ -83,26 +83,26 @@ Here we are generate JWT token and for that we are passing username and password
 
 ### 5. GET Tables For TenantID API
 
-* In the below GET API we are getting the Table bypassing the tenantId.
+* In the below GET API we are getting the Table by providing the tenantId.
 
-![Screenshot (277)](https://user-images.githubusercontent.com/87525355/155669772-634d720b-e3c1-468a-b6ad-88935d81c0d4.png)
+![image](https://user-images.githubusercontent.com/52093993/170498223-c36e8b2a-2550-4f1c-8573-13333f901dd8.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
 
-![Screenshot (278)](https://user-images.githubusercontent.com/87525355/155669956-841f72ed-bf6e-4f2b-8925-2a902fd39ab6.png)
+![image](https://user-images.githubusercontent.com/52093993/170498336-5e7a81c8-0a38-45ad-b41e-c5d78fa3ce8f.png)
 
 
 ###  6. GET Table Details API
 
 * In the below GET API we are getting Details. In that, we are passing tableName and tenantId.
 
-![Screenshot (281)](https://user-images.githubusercontent.com/87525355/155670124-ce7f53cf-5767-4ac8-8dd2-3d11a3436563.png)
+![image](https://user-images.githubusercontent.com/52093993/170498492-79183622-97cb-46a2-ab45-3d9bc4eba5fe.png)
 
 * Response
   * For the successful response, the response body will return all the Details.
 
-![Screenshot (282)](https://user-images.githubusercontent.com/87525355/155670222-2bdb20ca-fd84-4e73-b954-aef7acc733e9.png)
+![image](https://user-images.githubusercontent.com/52093993/170498540-8552a650-775a-4e56-9f33-a8d44d1962d6.png)
 
  * For the Unsuccessful response, if we attempt to get details for the table and there occurs some connection issue from the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
 
@@ -113,16 +113,18 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below GET API we are getting all the capacity plans by executing a query.
 
-![Screenshot (187)](https://user-images.githubusercontent.com/87525355/153822926-5bd0f199-3233-43db-8f2a-008d1dde4716.png)
+![image](https://user-images.githubusercontent.com/52093993/170498615-9e92d638-3fe8-46cb-91a4-6ae6e1b48609.png)
 
 * Response
-   * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans which are present in solr.
+   * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans available from the server side.
 
-![Screenshot (104)](https://user-images.githubusercontent.com/87525355/150317456-2a639334-0f3d-46d9-909a-d94c210d305e.png)
+![image](https://user-images.githubusercontent.com/52093993/170498820-80ba9bb2-1f0b-4543-953f-89f2708d81f8.png)
 
 ###  8. GET All Tables API
 
 * In the below GET API we would be getting the list of all tables stored in the server. This API has pagination implemented , in which the default values for Page Number and Size is 1 and 5 respectively which we can be changed as per requirement. 
+
+![image](https://user-images.githubusercontent.com/52093993/170498904-e1b944a2-5d6a-49ba-b221-6f09580c6b93.png)
 
 * **Response**
    * For the successful response, it will return status code as 200 , along with the success message, and the table list which are present in solr.
