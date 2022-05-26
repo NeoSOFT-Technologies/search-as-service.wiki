@@ -124,7 +124,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below GET API we would be getting the list of all tables stored in the server. This API has pagination implemented , in which the default values for Page Number and Size is 1 and 5 respectively which we can be changed as per requirement. 
 
-* ** Response**
+* **Response**
    * For the successful response, it will return status code as 200 , along with the success message, and the table list which are present in solr.
 
 ###  9. GET All Deleted Tables API
