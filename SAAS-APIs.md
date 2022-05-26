@@ -22,7 +22,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * In the below post API we are creating Tables. In that, we are passing tenantId and In the Request body passing tableName, capacity planning(SKU), and columns.
 
-![Screenshot (263)](https://user-images.githubusercontent.com/87525355/155661427-a7cd2855-f15b-47e0-ae6d-968f5620de88.png)
+![image](https://user-images.githubusercontent.com/52093993/170495879-1261aa64-576a-409e-af8e-2538413b8bdf.png)
 
 * Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table with the name demo1 is created. "1" in the table name is the tenantId of the user.
