@@ -14,7 +14,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * **Response**
 
-![image](https://user-images.githubusercontent.com/52093993/170485943-7de2a9c7-a068-4515-b220-39e79acbe030.png)
+![image](https://user-images.githubusercontent.com/52093993/170487099-9c71fcbe-acee-4b83-8bd6-fbc4956edb75.png)
 
 # ManageTables APIs
 
