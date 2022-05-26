@@ -106,7 +106,7 @@ Here we are generate JWT token and for that we are passing username and password
 
  * For the Unsuccessful response, if we attempt to get details for the table and there occurs some connection issue from the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
 
-![Screenshot (259)](https://user-images.githubusercontent.com/87525355/154658390-e9174058-e109-492b-8ecf-2b4468b82a03.png)
+![image](https://user-images.githubusercontent.com/52093993/170496332-fb25aa22-5d91-41ac-b3ae-aaf1ccc83f22.png)
 
 
 ###  7. GET Capacity-Plans API
