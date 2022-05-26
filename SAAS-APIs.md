@@ -100,7 +100,6 @@ Here we are generate JWT token and for that we are passing username and password
 ![Screenshot (281)](https://user-images.githubusercontent.com/87525355/155670124-ce7f53cf-5767-4ac8-8dd2-3d11a3436563.png)
 
 * Response
-
   * For the successful response, the response body will return all the Details.
 
 ![Screenshot (282)](https://user-images.githubusercontent.com/87525355/155670222-2bdb20ca-fd84-4e73-b954-aef7acc733e9.png)
