@@ -64,11 +64,11 @@ Here we are generate JWT token and for that we are passing username and password
 
 * For the Unsuccessful response, if we initialize a table for deletion which does not exist on the server then ,the response body will return a status code 107 along with a message stating that table demoss For TenantID 1 Not Found.
 
-![Screenshot (255)](https://user-images.githubusercontent.com/87525355/154657274-d72ed94f-01ce-454a-b111-13fbef4e3b43.png)
+![image](https://user-images.githubusercontent.com/52093993/170497559-98ddfdf3-7ba5-474b-8d3e-e49d325c029f.png)
 
 ### 4. Restore Table API
 
-* In the below PUT API we are restoring the deleted table by passing tableName and tenantId.
+* In the below PUT API we are restoring the deleted table by passing tableName and tenantId for the table under deletion.
 
 ![Screenshot (274)](https://user-images.githubusercontent.com/87525355/155669521-27a8f72b-1a98-42db-b64e-08e6b70064eb.png)
 
@@ -77,9 +77,9 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (239)](https://user-images.githubusercontent.com/87525355/154414538-de920189-59ae-4e52-adfa-62e6d11fb950.png))
 
- * For the Unsuccessful response, if we perform restoration of table which is not under deletion then m the response body will return a status code 100, along with a message that the table demo is not under deletion.
+ * For the Unsuccessful response, if we perform restoration of table which is not under deletion then , the response body will return a status code 100, along with a message that the table demo is not under deletion.
 
-![Screenshot (257)](https://user-images.githubusercontent.com/87525355/154657739-b13e903e-35ad-4582-8478-bf0bc73a5935.png)
+![image](https://user-images.githubusercontent.com/52093993/170497711-92c234e2-5e36-422a-af1d-6eb3658b5c62.png)
 
 ### 5. GET Tables For TenantID API
 
