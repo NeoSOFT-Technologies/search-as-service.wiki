@@ -31,7 +31,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 * For the Unsuccessful response, if we create an table having the same name as one of the tables under deletion process then ,the response body will return a status code 400 with a response message stating that the table with same name is under deletion.
 
-![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
+![image](https://user-images.githubusercontent.com/52093993/170497186-20eeda7c-bcdd-4eb3-98e9-0eaffa17f92a.png)
 
 ###  2. UPDATE Table API
 
