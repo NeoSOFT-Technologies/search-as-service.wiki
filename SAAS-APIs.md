@@ -29,7 +29,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (265)](https://user-images.githubusercontent.com/87525355/155661833-ef750d4d-4cad-4216-ae00-ddd7052e588c.png)
 
-* For the Unsuccessful response, if we attempt to create a table and there occurs some connection issue by the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
+* For the Unsuccessful response, if we attempt to create a table and there occurs some connection issue from the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
 
 ![Screenshot (251)](https://user-images.githubusercontent.com/87525355/154655551-cb44290b-a9df-4f1a-b97b-35555c86af77.png)
 
@@ -45,9 +45,7 @@ Here we are generate JWT token and for that we are passing username and password
 
 ![Screenshot (249)](https://user-images.githubusercontent.com/87525355/154415688-a39f1f11-ec37-43b2-b5de-320c456f7a53.png)
 
-* For the Unsuccessful response, the response body will return a status code 400 with a status bad_request performed.
-
-
+* For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 108 with a status Table is under deletion.
 
 ![Screenshot (253)](https://user-images.githubusercontent.com/87525355/154656823-7fceb8f1-7a67-4c43-a1c6-bd7bee9a573f.png)
 
