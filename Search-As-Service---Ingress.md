@@ -275,62 +275,121 @@ public ThrottlerMaxRequestSizeResponseDTO dataInjectionRequestSizeLimiter(String
 	
 ```
 
-## Global Exception Handling
+# Custom Exception Handling
 
-* **Exception handling** is one of the most important features of any Software application, either a monolithic web or REST full API or microservice. Certainly, we will not want our end-users to see a long error stack trace of null pointer exception or any database exception which is just meaningless and annoying to a very laymen users. Even you are an experienced developer and trying to call a third party REST API and something goes wrong, you must be figure out from the JSON response, what actually is happening under the hood.
+### Need For Custom Exceptions
 
-### Difference between local exception handling vs global exception handling
-
-* In SpringBoot the request is handled by Controller classes method - if any error occurred in any particular method of the controller class then it can be handled in that @Controller class only. This is the local exception handling.
-
-* Alternatively we can have Multiple @Controller class throwing the same kind of exception, grouping them, and handling them by the group can be called global exception handling.
+These are the main reasons for introducing custom exceptions:
+* **Business logic exceptions** – exceptions that are specific to the business logic and workflow. These help the application users or the developers understand what the exact problem is.
+* To catch and provide specific treatment to a subset of existing Java exceptions
 
 ### Advantage
-* The advantage of global exception handling is all the code necessary for handling any kind of error in the whole of our application can be separated and modularized.
+The Advantages of Custom Exception are as follows: 
+* Greater Code Trace-ability
+* Greater Code Usability
+* Improved Exception Handling
+* Ease in Debugging
 
-# ManageTables APIs Exception Handling
-### 1. CREATE Table 
+### Types Of Custom Exceptions
+* The Types of Custom Exceptions are as follows:
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cafb4fc6-7fff-6f41-2227-4ca10ba4f99e"><div dir="ltr" style="margin-left:0pt;" align="center">
 
-In **Create table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong SKU then got exception as "BAD_REQUEST" in response
+HTTP Status Code | Error Message | HTTP Status
+-- | -- | --
+101 | invalid table name | INVALID_TABLE_NAME
+102 | invalid SKU name | INVALID_SKU_NAME
+105 | invalid json input or json format | INVALID_INPUT_JSON
+107 | under deletion process | UNDER_DELETION_PROCESS
+108 | does not exist | TABLE_NOT_FOUND
+109 | not under deletion | TABLE_NOT_UNDER_DELETION
+110 | already exists | TABLE_ALREADY_EXISTS
+111 | invalid column name provided | INVALID_COLUMN_NAME
+112 | wrong datatype selected for non multivalued field | WRONG_DATA_TYPE
+</div></b><!--EndFragment-->
+</body>
+</html>
 
+
+### 1. Invalid Table Name
+* The Invalid Table Name Exception is thrown when we provide table name with special characters in it while creating a new table.
 * **Request API**
 
-![Create table](https://user-images.githubusercontent.com/65208936/154263204-b7f7285d-91f7-49f4-b882-1e3cf44bf113.png)
+![image](https://user-images.githubusercontent.com/52093993/170238535-a9daab37-bce3-470a-9465-b31f3ec9b3df.png)
 
 * **Exception Response**
 
-![Create table)](https://user-images.githubusercontent.com/65208936/154265539-f9ca379c-b837-461b-bc3f-9a8620fd193a.png)
+![image](https://user-images.githubusercontent.com/52093993/170238867-b36ede0f-2913-458d-b318-c1f0b9a6b915.png)
 
-### 2. UPDATE Table
-
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong name which is not present in table then got exception as "BAD_REQUEST" i.e Uncaught Error Occured: null in response
-
+### 2. Invalid Sku Name
+* The Invalid Sku Name Exception is thrown while we provide any plan other than the already predefined plans while creating a new table.
 * **Request API**
-![Update table](https://user-images.githubusercontent.com/65208936/154289030-c0542e0b-1258-48ab-8065-69f086a310cf.png)
+
+![image](https://user-images.githubusercontent.com/52093993/170218448-e78df86b-28ba-48a8-9dc1-f6583c7a0983.png)
 
 * **Exception Response**
-![Update table](https://user-images.githubusercontent.com/65208936/154289068-e6a37553-0bf1-4194-a450-e7309bf783fb.png)
 
-### 3. DELETE Table
-
-In **Delete table** request, if we try to delete already deleted table then we got error and that error we handle this using the exception. In below images we are passing wrong table name then got exception as "BAD_REQUEST" i.e Table name For Client ID is Already Under Deletion in response
-
-* **Request API and Exception Response**
-![Delete table](https://user-images.githubusercontent.com/65208936/154291193-e9b92b73-a721-470d-9f31-a4bff9c6aa8d.png)
+![image](https://user-images.githubusercontent.com/52093993/170218688-77d82e23-f9bd-471b-b203-9ea381897239.png)
 
 
-### 4. Restore Table
+### 3. Invalid Input Json
+* The Invalid Input Json Exception is thrown when we are inserting some data which is in improper format or structure.
+* **Request API**
 
-In **Update table** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong client id then got exception as "BAD_REQUEST" i.e Exception Occured While Performing Restore Delete For Table in response
+![image](https://user-images.githubusercontent.com/52093993/170234802-75c2c63b-3969-4661-81b1-29dc45fbd5f1.png)
 
+* **Exception Response**
 
-* **Request API and Exception Response**
-![Undo table](https://user-images.githubusercontent.com/65208936/154411960-32b27b4e-5733-4f1f-8f24-df66cbb706ad.png)
+![image](https://user-images.githubusercontent.com/52093993/170235553-9c0f202d-e1e4-48c7-949a-85362fde1ba4.png)
 
+### 4. Table Not Found
+* The Table Not Found Exception is thrown when we attempt to perform various with the table which does not existing on the backend server.
+* **Request API**
 
-### 5. GET Table Info
+![image](https://user-images.githubusercontent.com/52093993/170236319-5dbefe7e-cfc9-4c1f-8e1b-8e346b1486ce.png)
 
-In **Get table Info** request, if we pass wrong input then we got error and that error we handle this using the exception. In below images we are passing wrong client id then got exception as "BAD_REQUEST" i.e Table does not exist in response
+* **Exception Response**
 
-* **Request API and Exception Response**  
-![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
+![image](https://user-images.githubusercontent.com/52093993/170236619-b2030d1e-5337-4f4e-b5d5-3a2dd88c1f1e.png)
+
+### 5. Table Not Under Deletion
+* The Table Not Under Deletion Exception is thrown when we are performing restoration of a table which is not under deletion.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170237262-59fe7b0f-7b4a-4393-90bb-03d1af40a373.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170237373-762d0cce-36f9-4dd9-acdf-06590855af21.png)
+
+### 6. Table Already Exists
+* The Table Already Exists Exception is thrown when we create a new table having same name and tenant id as of the already existing table.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170237834-d4086f7f-c728-47c4-93e8-dc4ce9f37705.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170237949-ba47eb54-ea8d-447f-ae36-786500776d0d.png)
+
+### 7. Invalid Column Name
+* The Invalid Column Name Exception is thrown when we provide column name other than the alphanumeric format while performing create table.
+* **Request API** 
+
+![image](https://user-images.githubusercontent.com/52093993/170219615-675320c7-3aaf-415a-bc76-11d3a0ab5d2f.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170217488-dbf40f2a-fae8-4970-be78-c8ecd18e302b.png)
+
+### 8. Wrong Data Type
+* The Wrong Data Type Exception is thrown when we provide an invalid type for a column which has multivalued property enabled.
+* **Request API**
+
+![image](https://user-images.githubusercontent.com/52093993/170240537-a885521a-c23f-4d82-9728-e2ade8a0bbd3.png)
+
+* **Exception Response**
+
+![image](https://user-images.githubusercontent.com/52093993/170240178-c1c2a308-d52e-4c52-999a-8f174f3e15a0.png)
+
