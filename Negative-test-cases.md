@@ -3,7 +3,7 @@
 In Search as a Service product we got some positive response like 200 for successful and as well as we got some negative response like 400 for BAD REQUEST.
 
 # ManageTables APIs
-### CREATE Table 
+### 1. CREATE Table 
 
 In **Create table** request, if we provide any invalid value for a particular column field ,then we will be getting exception with code 400 i.e. BAD_REQUEST as a response. In below request we are providing the value as string for the field **required** which is of type boolean.
 
@@ -15,35 +15,43 @@ In **Create table** request, if we provide any invalid value for a particular co
 
 ![image](https://user-images.githubusercontent.com/52093993/170638057-8fd307f5-d4de-4c18-a84f-6664c7a45035.png)
 
-### UPDATE Table
+### 2. UPDATE Table
 
 In **Update table** request, if we attempt to perform update for a table which is not stored in the server , then we will be getting bad request along with status code 108 and message table is not found. 
 
 ### Request
-![image](https://user-images.githubusercontent.com/52093993/170639594-c04f0f36-e4c7-4100-9084-44a407c42a68.png)
+![image](https://user-images.githubusercontent.com/52093993/170639818-4c540bb5-3473-492e-9623-7d829e83d403.png)
 
 ### Response
 ![image](https://user-images.githubusercontent.com/52093993/170639637-ee765a3c-d291-44c8-bf9b-ad4f75396574.png)
 
-### DELETE Table
+### 3. DELETE Table
 
-In **Delete table** request, if we try to delete already deleted table then we got 400 i.e. BAD_REQUEST as a response. In below images we are passing wrong table name then we got negative response as "BAD_REQUEST" in response.
+In **Delete table** request, if we try to delete a table which is already under deletion process then we get a response resulting as bad request along status code as 107 and message table already in deletion. 
 
-* Request and Response
-![Delete table](https://user-images.githubusercontent.com/65208936/154291193-e9b92b73-a721-470d-9f31-a4bff9c6aa8d.png)
+### Request
+![image](https://user-images.githubusercontent.com/52093993/170639963-a5dd3bca-6a14-42db-af74-b353faa5ed40.png)
 
+### Response
+![image](https://user-images.githubusercontent.com/52093993/170640002-0a338c24-526d-42ac-8bed-fdca6a0c736e.png)
 
-### Restore Table
+### 4. Restore Table
 
-In **Update table** request, if we pass wrong input then we got 400 i.e. BAD_REQUEST as a response. In below images we are passing wrong client id then we got negative response as "BAD_REQUEST" in response.
+In **Restore Table** request, if we attempt to restore a table not been initialized for deletion , then we will be getting status code as 109 and message table not under deletion as a response.
 
-* Request and Response
-![Undo table](https://user-images.githubusercontent.com/65208936/154411960-32b27b4e-5733-4f1f-8f24-df66cbb706ad.png)
+### Request
+![image](https://user-images.githubusercontent.com/52093993/170640288-adc1063c-bb2d-4904-b079-82b19a4c4fde.png)
 
+### Response
+![image](https://user-images.githubusercontent.com/52093993/170640316-9aac9f1a-c765-49bc-bd71-1099e0bfd733.png)
 
-### GET Table Info
+### 5. GET Table Info
 
-In **Get table Info** request, if we pass wrong input then we got 400 i.e. BAD_REQUEST as a response. In below images we are passing wrong client id then we got negative response as "BAD_REQUEST" in response.
+In **Get table Info** request, if we try to get the detail for a table under deletion then we will be getting a response along with status code as 107 and message table under deletion.
 
-* Request and Response
-![Get table Info](https://user-images.githubusercontent.com/65208936/154413217-59dccbb3-40af-40e8-ad07-14e803a8f4ca.png)
+### Request
+![image](https://user-images.githubusercontent.com/52093993/170640946-7ed04e2f-e3d2-4d61-ba13-79382b6e4d2b.png)
+
+### Response
+![image](https://user-images.githubusercontent.com/52093993/170641018-d07fb2d2-70c1-440b-be8c-8609d129827c.png)
+
