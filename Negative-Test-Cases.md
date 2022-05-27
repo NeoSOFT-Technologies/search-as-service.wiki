@@ -55,3 +55,14 @@ In **Get table Info** request, if we try to get the detail for a table under del
 ### Response
 ![image](https://user-images.githubusercontent.com/52093993/170641018-d07fb2d2-70c1-440b-be8c-8609d129827c.png)
 
+# Input Document API's
+In Input Document we have two API's one is for **nrt** and other is the * batch ingestion . For both the cases if we do provide the data for insertion  which is invalid or does not matches the column structure we would be getting a response as a bad request along with status code as 400 and message document format is invalid. For this we are taking NRT api as an example.
+
+### Request
+![image](https://user-images.githubusercontent.com/52093993/170642946-2c2fea7a-fa90-42f7-8a3b-a35f6e1e3dbc.png)
+
+### Response
+![image](https://user-images.githubusercontent.com/52093993/170643023-d1952b48-5272-4a45-ada3-598d11ca67cc.png)
+
+
+
