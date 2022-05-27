@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170502512-e79ce9b6-b685-45a1-ae78-efb1b7a735ab.png)
 
-* **Response**
+### Response
    * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo is updated successfully.
 
 ![image](https://user-images.githubusercontent.com/52093993/170502698-d6e6f562-5df7-4a50-bf89-25511db8b13d.png)
@@ -37,7 +37,7 @@
 
 ![Screenshot (271)](https://user-images.githubusercontent.com/87525355/155669069-2b73c016-c9c8-4c94-a41e-b6bac962ce23.png)
 
-* **Response**
+### Response
   * For the successful response, the response body will return a status code 200, with a response message stating that the table having name demo is 
    deleted Successfully.
 
@@ -53,7 +53,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170501947-28c2f9c7-e243-45db-99ff-e1937679cdc3.png)
 
-* **Response**
+### Response
   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo restore Successfully.  
 
 ![image](https://user-images.githubusercontent.com/52093993/170501996-7fda6dcc-077a-4e89-b33b-15c403f79db1.png)
@@ -68,7 +68,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170498223-c36e8b2a-2550-4f1c-8573-13333f901dd8.png)
 
-* **Response**
+### Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
 
 ![image](https://user-images.githubusercontent.com/52093993/170498336-5e7a81c8-0a38-45ad-b41e-c5d78fa3ce8f.png)
@@ -80,7 +80,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170498492-79183622-97cb-46a2-ab45-3d9bc4eba5fe.png)
 
-* **Response**
+### Response
   * For the successful response, the response body will return all the Details.
 
 ![image](https://user-images.githubusercontent.com/52093993/170498540-8552a650-775a-4e56-9f33-a8d44d1962d6.png)
@@ -96,7 +96,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170498615-9e92d638-3fe8-46cb-91a4-6ae6e1b48609.png)
 
-* **Response**
+### Response
    * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans available from the server side.
 
 ![image](https://user-images.githubusercontent.com/52093993/170498820-80ba9bb2-1f0b-4543-953f-89f2708d81f8.png)
@@ -107,7 +107,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170498904-e1b944a2-5d6a-49ba-b221-6f09580c6b93.png)
 
-* **Response**
+### Response
    * For the successful response, it will return status code as 200 , along with the success message, and the table list which are present in solr.
 
 ![image](https://user-images.githubusercontent.com/52093993/170499098-2a7b8109-5576-4248-bd41-dc70de43e612.png)
@@ -118,7 +118,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170499437-f5508fd6-07f5-44d9-8db9-f68250c4e0ce.png)
 
-* **Response** 
+### Response 
   * For the successful response In the response body, will return the status code as 200 ,along with success message and tables which are in deletion process
 
 ![image](https://user-images.githubusercontent.com/52093993/170499526-a9aa6c1f-d668-4527-b028-e73b040124fa.png)
@@ -135,7 +135,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170501661-f7d919a1-592b-460f-9284-357fea53e933.png)
 
-* **Response**
+### Response
   * For the successful response In the response body, will return the status code, and a success message stating that data is been inserted.
 
 ![image](https://user-images.githubusercontent.com/52093993/170501706-62c332f1-c615-49a9-a147-9f3dedfe4bb1.png)
@@ -150,7 +150,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170501131-f56ef294-1704-45da-99f8-6d464ab8d61f.png)
 
-* **Response**
+### Response
   * For the successful response In the response body, will return the status code, and a success message stating that data is been added successfully.
 
 ![image](https://user-images.githubusercontent.com/52093993/170501181-337a0f64-93f7-41f6-9950-f4e32caf8f57.png)
