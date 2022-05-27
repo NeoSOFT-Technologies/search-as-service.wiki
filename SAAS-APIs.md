@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/52093993/170495879-1261aa64-576a-409e-af8e-2538413b8bdf.png)
 
-* **Response**
+### Response
   * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table is been created successfully.
 
 ![image](https://user-images.githubusercontent.com/52093993/170496739-16d88382-1568-435a-bc56-1ffa83234299.png)
