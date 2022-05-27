@@ -393,3 +393,309 @@ HTTP Status Code | Error Message | HTTP Status
 
 ![image](https://user-images.githubusercontent.com/52093993/170240178-c1c2a308-d52e-4c52-999a-8f174f3e15a0.png)
 
+# Near Real Time Searching
+
+* Near Real Time (NRT) search means that documents are available for search almost immediately after being indexed.
+
+* This allows additions and updates to documents to be seen in 'near' real time. Solr does not block updates while a commit is in progress. Nor does it wait for background merges to complete before opening a new search of indexes and returning.
+
+* With NRT, you can modify a commit command to be a soft commit, which avoids parts of a standard commit that can be costly. You will still want to do standard commits to ensure that documents are in stable storage, but soft commits let you see a very near real time view of the index in the meantime.
+
+However, pay special attention to cache and autowarm settings as they can have a significant impact on NRT performance.
+
+### RealTime Get
+
+* For index updates to be visible (searchable), some kind of commit must reopen a searcher to a new point-in-time view of the index.
+
+* The realtime get feature allows retrieval (by unique-key) of the latest version of any documents without the associated cost of reopening a searcher. This is primarily useful when using Solr as a NoSQL data store and not just a search index.
+
+Real Time Get relies on the update log feature, which is enabled by default and can be configured in
+solrconfig.xml:
+
+```
+<updateLog>
+  <str name="dir">${solr.ulog.dir:}</str>
+</updateLog>
+
+```
+
+Real Time Get requests can be performed using the /get handler which exists implicitly in Solr - see Implicit RequestHandlers - it’s equivalent to the following Service:
+
+```
+
+public String parseSolrSchemaArray(String collectionName, String jsonString) {
+		SolrClient solrClient = new HttpSolrClient.Builder(baseSolrUrl + "/" + collectionName).build();
+
+		JSONObject jsonObject = new JSONObject(jsonString);
+		log.debug("json Object :-" + jsonObject);
+		JSONArray jArray = new JSONArray();
+
+		for (@SuppressWarnings("rawtypes")
+		Iterator iterator = jsonObject.keySet().iterator(); iterator.hasNext();) {
+			String key = (String) iterator.next();
+			jArray = (JSONArray) jsonObject.get(key);
+		}
+		log.debug("input array :-" + jArray.toString());
+
+		return jArray.toString();
+	}
+
+```
+
+For example, if you started Solr using the bin/solr -e techproducts example command, you could then index a new document (with out committing it) like so:
+
+```
+curl 'http://localhost:8983/solr/techproducts/update/json?commitWithin=10000000' \
+  -H 'Content-type:application/json' -d '[{"id":"mydoc","name":"realtime-get test!"}]'
+
+```
+### Batching 
+
+* Combine multiple requests in one HTTP call using JSON batching
+
+* JSON batching allows you to optimize your application by combining multiple requests  into a single JSON object.
+
+### Request format
+
+
+* A JSON batch request body consists of a single JSON object with one required property: requests. The requests property is an array of individual requests. For each individual request, the id, method, and url properties are required.
+
+* The id property functions primarily as a correlation value to associate individual responses with requests. This allows the server to process requests in the batch in the most efficient order.
+
+* The method and url properties are exactly what you would see at the start of any given HTTP request. The method is the HTTP method, and the URL is the resource URL the individual request would typically be sent to.
+
+* Individual requests can optionally also contain a headers property and a body property. Both of these properties are typically JSON objects, as shown in the previous example. In some cases, the body might be a base64 URL-encoded value rather than a JSON object - for example, when the body is an image. When a body is included with the request, the headers object must contain a value for Content-Type.
+
+For Example:
+
+```
+
+{
+"batch":
+[
+  {
+        "books" :[
+  {
+    "id" : 1,
+    "color" : "The Lightning Thief",
+    "author" : "Rick Riordan",
+    "price" : 123
+  } 
+],
+"movie" :[
+  {
+    "id" : 1,
+    "movie" : "The Lightning Thief",
+    "actor" : "Rick Riordan",
+    "price" : 123
+  }  
+],
+"hero" :[
+  {
+    "id" : 1,
+    "movie" : "The Lightning Thief",
+    "actor" : "Rick Riordan",
+    "price" : 123
+  }
+  ]
+  }
+]
+}
+
+```
+
+### Response format
+
+* The status code on a batch response is typically 200 or 400. If the batch request itself is malformed, the status code is 400. If the batch request is parseable, the status code is 200. A 200 status code on the batch response does not indicate that the individual requests inside the batch succeeded. This is why each individual response in the responses property has a status code.
+
+For Example:
+
+```
+
+[[{"color":"The Lightning Thief","author":"Rick Riordan","price":123,"id":1}],[{"actor":"Rick Riordan","movie":"The Lightning Thief","price":123,"id":1}],[{"actor":"Rick Riordan","movie":"The Lightning Thief","price":123,"id":1}]]
+
+```
+# Generate JWT Token
+
+JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.
+
+Although JWTs can be encrypted to also provide secrecy between parties, we will focus on signed tokens. Signed tokens can verify the integrity of the claims contained within it, while encrypted tokens hide those claims from other parties. When tokens are signed using public/private key pairs, the signature also certifies that only the party holding the private key is the one that signed it.
+
+# user-resource
+
+Here we are generate JWT token and for that we are passing username and password which created in keycloak User section.
+
+## Request
+
+![image](https://user-images.githubusercontent.com/52093993/170485691-0acf6fd0-c816-4521-a680-5521ad5075e1.png)
+
+## Response
+
+![image](https://user-images.githubusercontent.com/52093993/170487099-9c71fcbe-acee-4b83-8bd6-fbc4956edb75.png)
+
+# Search As Service - Ingress API's
+
+## ManageTable API's
+
+### 1. CREATE Table API
+
+* In the below post API we are creating Tables. In that, we are passing tenantId and In the Request body passing tableName, capacity planning(SKU), and columns.
+
+![image](https://user-images.githubusercontent.com/52093993/170495879-1261aa64-576a-409e-af8e-2538413b8bdf.png)
+
+### Response
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that the table is been created successfully.
+
+![image](https://user-images.githubusercontent.com/52093993/170496739-16d88382-1568-435a-bc56-1ffa83234299.png)
+
+* For the Unsuccessful response, if we create an table having the same name as one of the tables under deletion process then ,the response body will return a status code 107 with a response message stating that the table with same name is under deletion.
+
+![image](https://user-images.githubusercontent.com/52093993/170497186-20eeda7c-bcdd-4eb3-98e9-0eaffa17f92a.png)
+
+###  2. UPDATE Table API
+
+* In the below PUT API, it is used to updates the column of the table by passing tableName and the tenantId.
+
+![image](https://user-images.githubusercontent.com/52093993/170502512-e79ce9b6-b685-45a1-ae78-efb1b7a735ab.png)
+
+### Response
+   * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo is updated successfully.
+
+![image](https://user-images.githubusercontent.com/52093993/170502698-d6e6f562-5df7-4a50-bf89-25511db8b13d.png)
+
+* For the Unsuccessful response, if we try to update the table which is been under deletion then  the response body will return a status code 107 with a status Under Deletion.
+
+![image](https://user-images.githubusercontent.com/52093993/170497405-d3369efa-5089-4119-b71a-599fe51eb00b.png)
+
+
+### 3. DELETE Table API
+
+* In the below DELETE API we are deleting the table by passing tableName and tenantId .
+
+![Screenshot (271)](https://user-images.githubusercontent.com/87525355/155669069-2b73c016-c9c8-4c94-a41e-b6bac962ce23.png)
+
+### Response
+  * For the successful response, the response body will return a status code 200, with a response message stating that the table having name demo is 
+   deleted Successfully.
+
+![Screenshot (272)](https://user-images.githubusercontent.com/87525355/155669225-1e1055f0-862f-45fb-aa3c-ec503f25e19d.png)
+
+* For the Unsuccessful response, if we initialize a table for deletion which does not exist on the server then ,the response body will return a status code 108 along with a message stating that table demoss For TenantID 1 is Not Found.
+
+![image](https://user-images.githubusercontent.com/52093993/170497559-98ddfdf3-7ba5-474b-8d3e-e49d325c029f.png)
+
+### 4. Restore Table API
+
+* In the below PUT API we are restoring the deleted table by passing tableName and tenantId for the table under deletion.
+
+![image](https://user-images.githubusercontent.com/52093993/170501947-28c2f9c7-e243-45db-99ff-e1937679cdc3.png)
+
+### Response
+  * For the successful response, the response body will return a status code 200 with a response message stating that the table with the name demo1 Undo restore Successfully.  
+
+![image](https://user-images.githubusercontent.com/52093993/170501996-7fda6dcc-077a-4e89-b33b-15c403f79db1.png)
+
+ * For the Unsuccessful response, if we perform restoration of table which is not under deletion then , the response body will return a status code 109, and a message that the table demo is not under deletion.
+
+![image](https://user-images.githubusercontent.com/52093993/170497711-92c234e2-5e36-422a-af1d-6eb3658b5c62.png)
+
+### 5. GET Tables For TenantID API
+
+* In the below GET API we are getting the Table by providing the tenantId.
+
+![image](https://user-images.githubusercontent.com/52093993/170498223-c36e8b2a-2550-4f1c-8573-13333f901dd8.png)
+
+### Response
+  * For the successful response, the response body will return a status code 200 with a responseMessage stating that all table names which is present in solr
+
+![image](https://user-images.githubusercontent.com/52093993/170498336-5e7a81c8-0a38-45ad-b41e-c5d78fa3ce8f.png)
+
+
+###  6. GET Table Details API
+
+* In the below GET API we are getting Details. In that, we are passing tableName and tenantId.
+
+![image](https://user-images.githubusercontent.com/52093993/170498492-79183622-97cb-46a2-ab45-3d9bc4eba5fe.png)
+
+### Response
+  * For the successful response, the response body will return all the Details.
+
+![image](https://user-images.githubusercontent.com/52093993/170498540-8552a650-775a-4e56-9f33-a8d44d1962d6.png)
+
+ * For the Unsuccessful response, if we attempt to get details for the table and there occurs some connection issue from the server then ,the response body will return a status code 400 with a response message stating that the Connection Refused by the server.
+
+![image](https://user-images.githubusercontent.com/52093993/170496332-fb25aa22-5d91-41ac-b3ae-aaf1ccc83f22.png)
+
+
+###  7. GET Capacity-Plans API
+
+* In the below GET API we are getting all the capacity plans by executing a query.
+
+![image](https://user-images.githubusercontent.com/52093993/170498615-9e92d638-3fe8-46cb-91a4-6ae6e1b48609.png)
+
+### Response
+   * For the successful response, it will return statuscode as 200 , success message . and all the capacity plans available from the server side.
+
+![image](https://user-images.githubusercontent.com/52093993/170498820-80ba9bb2-1f0b-4543-953f-89f2708d81f8.png)
+
+###  8. GET All Tables API
+
+* In the below GET API we would be getting the list of all tables stored in the server. This API has pagination implemented , in which the default values for Page Number and Size is 1 and 5 respectively which we can be changed as per requirement. 
+
+![image](https://user-images.githubusercontent.com/52093993/170498904-e1b944a2-5d6a-49ba-b221-6f09580c6b93.png)
+
+### Response
+   * For the successful response, it will return status code as 200 , along with the success message, and the table list which are present in solr.
+
+![image](https://user-images.githubusercontent.com/52093993/170499098-2a7b8109-5576-4248-bd41-dc70de43e612.png)
+
+###  9. GET All Deleted Tables API
+
+* In the below GET API we would be getting the list of all tables which is been initialized or is under deletion. This API contains same pagination implementation as above for the get all tables.
+
+![image](https://user-images.githubusercontent.com/52093993/170499437-f5508fd6-07f5-44d9-8db9-f68250c4e0ce.png)
+
+### Response 
+  * For the successful response In the response body, will return the status code as 200 ,along with success message and tables which are in deletion process
+
+![image](https://user-images.githubusercontent.com/52093993/170499526-a9aa6c1f-d668-4527-b028-e73b040124fa.png)
+
+## Input Documents
+
+###  1. Input Documents API
+
+* **commit= true**
+  * This ensures that as soon as the index is updated, it is written to disk.
+* **Softcommit= true**
+  * Solr makes changes to Lucene quickly, but does not guarantee that Lucene is written to disk this gives faster visibility because its not waiting for background merges to finish.
+* In below POST API for input documents. In that, we are passing table names and near real time (NRT).
+
+![image](https://user-images.githubusercontent.com/52093993/170501661-f7d919a1-592b-460f-9284-357fea53e933.png)
+
+### Response
+  * For the successful response In the response body, will return the status code, and a success message stating that data is been inserted.
+
+![image](https://user-images.githubusercontent.com/52093993/170501706-62c332f1-c615-49a9-a147-9f3dedfe4bb1.png)
+
+ * For the Unsuccessful response, if insertion process is performed for the table which is not present in the server , then the response body will return a status code 108 with response message stating that the Table is not found.
+
+![image](https://user-images.githubusercontent.com/52093993/170501533-8e678078-5e6a-4c62-93e6-a2a29989572f.png)
+
+### 2. NRT Input Documents API
+
+* In below POST API for input documents. In that, we are passing table names and near real time (NRT).
+
+![image](https://user-images.githubusercontent.com/52093993/170501131-f56ef294-1704-45da-99f8-6d464ab8d61f.png)
+
+### Response
+  * For the successful response In the response body, will return the status code, and a success message stating that data is been added successfully.
+
+![image](https://user-images.githubusercontent.com/52093993/170501181-337a0f64-93f7-41f6-9950-f4e32caf8f57.png)
+
+ * For the Unsuccessful response, if the provided data for insertion process is not valid or of required form then the response body will return a status code 105 along with response message stating invalid input format.
+
+![image](https://user-images.githubusercontent.com/52093993/170501267-1f81e7e8-5023-4146-825a-e0cd74f59ed8.png)
+
+
+
+
