@@ -17,12 +17,13 @@ In **Create table** request, if we provide any invalid value for a particular co
 
 ### UPDATE Table
 
-In **Update table** request, if we pass wrong input then we got 400 i.e. BAD_REQUEST as a response. In below images we are passing wrong name which is not present in table then we got negative response as "BAD_REQUEST" in response.
-* Request
-![Update table](https://user-images.githubusercontent.com/65208936/154289030-c0542e0b-1258-48ab-8065-69f086a310cf.png)
+In **Update table** request, if we attempt to perform update for a table which is not stored in the server , then we will be getting bad request along with status code 108 and message table is not found. 
 
-* Response
-![Update table](https://user-images.githubusercontent.com/65208936/154289068-e6a37553-0bf1-4194-a450-e7309bf783fb.png)
+### Request
+![image](https://user-images.githubusercontent.com/52093993/170639594-c04f0f36-e4c7-4100-9084-44a407c42a68.png)
+
+### Response
+![image](https://user-images.githubusercontent.com/52093993/170639637-ee765a3c-d291-44c8-bf9b-ad4f75396574.png)
 
 ### DELETE Table
 
