@@ -10,7 +10,7 @@
 
 * When Solr builds its index schema, it uses data from several different XML files instead of one source. This composite structure enables Solr to reuse common artifacts such as field types, and to enable customization extensions as separate files. The files Solr accesses are the index-specific schema.xml file, the common schema-field-types.xml file, and schema-generic-fields.xml files. The schema.xml file is the only place where XML elements such as uniqueKey, field, dynamicField, and copyField are defined. The schema-field-types.xml and schema-generic-fields.xml files are used to define fieldType XML elements.
 
-#### **1. Unique key:**
+### **1. Unique key:**
 * Unique keys assign a unique identity to each Solr document, similarly to the way primary keys work in databases. For example, the CategoryEntry index's schema.xml file defines catentry_id field as a unique key. Each of the default index types defines a single uniqueKey element in their corresponding schema.xml file.
 
 ### **2. Field:**
@@ -21,9 +21,9 @@
 ```<field name="mfName" type= "wc_text_${lang:en}" indexed="true" stored="true"  multiValued="false"/>```
 
 
-# Creating Schema And Updating Schema
+## Creating Schema And Updating Schema
 
-## 1) **Creating Schema** :
+### 1) **Creating Schema** :
 
  * For Example:
 ```
@@ -119,7 +119,7 @@ public SolrSchemaResponseDTO create(String tableName,String name,SolrSchemaDTO n
 	}
 
 ```
-## 2) Updating Schema:
+### 2) Updating Schema:
  * For Example:
 * To add, remove or replace fields, dynamic field rules, copy field rules, or new field types, you can send a POST request to the /collection/schema/ endpoint with a sequence of commands to perform the requested actions
 
