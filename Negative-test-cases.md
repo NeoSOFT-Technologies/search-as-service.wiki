@@ -5,18 +5,15 @@ In Search as a Service product we got some positive response like 200 for succes
 # ManageTables APIs
 ### CREATE Table 
 
-In **Create table** request, if we pass wrong input then we got 400 i.e. BAD_REQUEST as a response. In below images we are passing wrong SKU then we got negative response as "BAD_REQUEST" in response
+In **Create table** request, if we provide any invalid value for a particular column field ,then we will be getting exception with code 400 i.e. BAD_REQUEST as a response. In below request we are providing the value as string for the field **required** which is of type boolean.
 
-* Request
+### Request
 
-![Create table](https://user-images.githubusercontent.com/65208936/154263204-b7f7285d-91f7-49f4-b882-1e3cf44bf113.png)
+![image](https://user-images.githubusercontent.com/52093993/170638007-72fae13c-a531-4674-bd9a-78c9689cc326.png)
 
-* Response
+### Response
 
-![Create table)](https://user-images.githubusercontent.com/65208936/154265539-f9ca379c-b837-461b-bc3f-9a8620fd193a.png)
-
-
-
+![image](https://user-images.githubusercontent.com/52093993/170638057-8fd307f5-d4de-4c18-a84f-6664c7a45035.png)
 
 ### UPDATE Table
 
