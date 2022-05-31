@@ -281,7 +281,15 @@ Capacity planning is a type of production planning that involves determining pro
 * **Scalability -** To increase scalability we need shards because the number of shards the increase the number of the size of tables also increases hence more increases scalability.
 * **Availability-** If our one server goes down due to some unavoidable reasons ,due to which node1 also goes down then we can use another server by creating the replicas of node1 in the node2 .
 
+### Shards
+* Every document or the record inside a particular collection will be stored inside one shard only. 
+* Now the question arise what is shard and why its used , let us take an example to have a clear picture , if we have a collection name students which contains record of each student in form of documents present in college , but the record for all student under a single node can be  difficult so what can be done here is to split our collection into multiple sections in form of shards. 
+* In this example the department field of each student can be used to denote the shard that they belong to so that it helps in fetching the student record based on department as well as for insertion of new students . 
+* The capacity plan as we see have section of shards mentioned which denotes the number of section the collection can be divided and stored
 
+### Replicas
+* A replica is a physical copy of a shard
+* Replicas is used to denote the number of replication , that is the number of duplicate copies of the table to be stored across multiple servers.
 
 # Near Real Time Searching
 
