@@ -274,10 +274,12 @@ public ThrottlerMaxRequestSizeResponseDTO dataInjectionRequestSizeLimiter(String
 
 	
 ```
-#Capacity Plans
+
+# Capacity Plans
+
 Capacity planning is a type of production planning that involves determining production capacity and workforce needs to make sure your supply chain is equipped to meet demand.Capacity planning provides two properties which have non functional requirement(NFR) that are :
-* **Scalability** - To increase scalability we need shards because the number of shards the increase the number of the size of tables also increases hence more increases scalability.
-* **Availability **- If our one server goes down due to some unavoidable reasons ,due to which node1 also goes down then we can use another server by creating the replicas of node1 in the node2 .
+* **Scalability -** To increase scalability we need shards because the number of shards the increase the number of the size of tables also increases hence more increases scalability.
+* **Availability-** If our one server goes down due to some unavoidable reasons ,due to which node1 also goes down then we can use another server by creating the replicas of node1 in the node2 .
 
 
 
