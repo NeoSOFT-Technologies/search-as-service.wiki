@@ -290,6 +290,29 @@ Capacity planning is a type of production planning that involves determining pro
 ### Replicas
 * A replica is a physical copy of a shard
 * Replicas is used to denote the number of replication , that is the number of duplicate copies of the table to be stored across multiple servers.
+* To achieve high-availability/fault-tolerant behavior, every node of the cluster must have a replica of every collection.
+
+### Types of Capacity Plans
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-12643a74-7fff-5ce6-a016-b7fa1a1a0ff4"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Sku | Name | Replicas | Shards
+-- | -- | -- | --
+B | Basic | 1 | 1
+S1 | Standard | 2 | 2
+S2 | Standard | 2 | 3
+S3 | Standard | 3 | 5
+P | Premium | 3 | 7
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+
+
+* Server sharding involves splitting a single Server index into multiple parts, which may be on different machines.
+* When the data is too large for one node, you can break it up and store it in sections by creating one or more shards, each containing a unique slice of the index.
+* The capacity plan configurations might change in future
 
 # Near Real Time Searching
 
